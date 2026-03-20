@@ -1,0 +1,3 @@
+https://developer.apple.com/documentation/swiftui/spacer
+https://developer.apple.com/documentation/swiftui/spacer/init(minlength:)
+https://developer.apple.com/documentation/swiftui/spacer/minlength

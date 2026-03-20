@@ -1,0 +1,4 @@
+https://developer.apple.com/documentation/swiftui/contentmarginplacement
+https://developer.apple.com/documentation/swiftui/contentmarginplacement/automatic
+https://developer.apple.com/documentation/swiftui/contentmarginplacement/scrollcontent
+https://developer.apple.com/documentation/swiftui/contentmarginplacement/scrollindicators

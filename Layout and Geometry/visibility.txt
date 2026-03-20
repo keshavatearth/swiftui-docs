@@ -1,0 +1,4 @@
+https://developer.apple.com/documentation/swiftui/visibility
+https://developer.apple.com/documentation/swiftui/visibility/automatic
+https://developer.apple.com/documentation/swiftui/visibility/hidden
+https://developer.apple.com/documentation/swiftui/visibility/visible

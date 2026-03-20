@@ -1,0 +1,4 @@
+https://developer.apple.com/documentation/swiftui/safearearegions
+https://developer.apple.com/documentation/swiftui/safearearegions/all
+https://developer.apple.com/documentation/swiftui/safearearegions/container
+https://developer.apple.com/documentation/swiftui/safearearegions/keyboard

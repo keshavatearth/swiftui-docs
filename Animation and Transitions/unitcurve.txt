@@ -1,0 +1,13 @@
+https://developer.apple.com/documentation/swiftui/unitcurve
+https://developer.apple.com/documentation/swiftui/unitcurve/bezier(startcontrolpoint:endcontrolpoint:)
+https://developer.apple.com/documentation/swiftui/unitcurve/circulareasein
+https://developer.apple.com/documentation/swiftui/unitcurve/circulareaseinout
+https://developer.apple.com/documentation/swiftui/unitcurve/circulareaseout
+https://developer.apple.com/documentation/swiftui/unitcurve/easein
+https://developer.apple.com/documentation/swiftui/unitcurve/easeineaseout
+https://developer.apple.com/documentation/swiftui/unitcurve/easeinout
+https://developer.apple.com/documentation/swiftui/unitcurve/easeout
+https://developer.apple.com/documentation/swiftui/unitcurve/inverse
+https://developer.apple.com/documentation/swiftui/unitcurve/linear
+https://developer.apple.com/documentation/swiftui/unitcurve/value(at:)
+https://developer.apple.com/documentation/swiftui/unitcurve/velocity(at:)

@@ -1,0 +1,2 @@
+https://developer.apple.com/documentation/swiftui/snapshotresponse
+https://developer.apple.com/documentation/swiftui/snapshotresponse/init(restoreddefaultstate:estimatedsnapshotexpiration:identifier:)

@@ -1,0 +1,72 @@
+- https://developer.apple.com/documentation/swiftui/dropconfiguration
+  - https://developer.apple.com/documentation/swiftui/dropconfiguration/accepteditemcount
+  - https://developer.apple.com/documentation/swiftui/dropconfiguration/init(operation:)
+  - https://developer.apple.com/documentation/swiftui/dropconfiguration/operation
+
+- https://developer.apple.com/documentation/swiftui/dropdelegate
+  - https://developer.apple.com/documentation/swiftui/dropdelegate/dropentered(info:)
+  - https://developer.apple.com/documentation/swiftui/dropdelegate/dropentered(info:)-2tqut
+  - https://developer.apple.com/documentation/swiftui/dropdelegate/dropexited(info:)
+  - https://developer.apple.com/documentation/swiftui/dropdelegate/dropexited(info:)-7w9t2
+  - https://developer.apple.com/documentation/swiftui/dropdelegate/dropupdated(info:)
+  - https://developer.apple.com/documentation/swiftui/dropdelegate/dropupdated(info:)-2mktz
+  - https://developer.apple.com/documentation/swiftui/dropdelegate/performdrop(info:)
+  - https://developer.apple.com/documentation/swiftui/dropdelegate/validatedrop(info:)
+  - https://developer.apple.com/documentation/swiftui/dropdelegate/validatedrop(info:)-1hqfh
+
+- https://developer.apple.com/documentation/swiftui/dropinfo
+  - https://developer.apple.com/documentation/swiftui/dropinfo/hasitemsconforming(to:)
+  - https://developer.apple.com/documentation/swiftui/dropinfo/hasitemsconforming(to:)-47irh
+  - https://developer.apple.com/documentation/swiftui/dropinfo/hasitemsconforming(to:)-4qeez
+  - https://developer.apple.com/documentation/swiftui/dropinfo/itemproviders(for:)
+  - https://developer.apple.com/documentation/swiftui/dropinfo/itemproviders(for:)-93409
+  - https://developer.apple.com/documentation/swiftui/dropinfo/itemproviders(for:)-b6fo
+  - https://developer.apple.com/documentation/swiftui/dropinfo/location
+
+- https://developer.apple.com/documentation/swiftui/dropoperation
+  - https://developer.apple.com/documentation/swiftui/dropoperation/alias
+  - https://developer.apple.com/documentation/swiftui/dropoperation/cancel
+  - https://developer.apple.com/documentation/swiftui/dropoperation/copy
+  - https://developer.apple.com/documentation/swiftui/dropoperation/delete
+  - https://developer.apple.com/documentation/swiftui/dropoperation/forbidden
+  - https://developer.apple.com/documentation/swiftui/dropoperation/move
+  - https://developer.apple.com/documentation/swiftui/dropoperation/set
+  - https://developer.apple.com/documentation/swiftui/dropoperation/set/alias
+  - https://developer.apple.com/documentation/swiftui/dropoperation/set/cancel
+  - https://developer.apple.com/documentation/swiftui/dropoperation/set/copy
+  - https://developer.apple.com/documentation/swiftui/dropoperation/set/delete
+  - https://developer.apple.com/documentation/swiftui/dropoperation/set/forbidden
+  - https://developer.apple.com/documentation/swiftui/dropoperation/set/init(rawvalue:)
+  - https://developer.apple.com/documentation/swiftui/dropoperation/set/move
+
+- https://developer.apple.com/documentation/swiftui/dropproposal
+  - https://developer.apple.com/documentation/swiftui/dropproposal/init(operation:)
+  - https://developer.apple.com/documentation/swiftui/dropproposal/init(withinapplication:outsideapplication:)
+  - https://developer.apple.com/documentation/swiftui/dropproposal/operation
+  - https://developer.apple.com/documentation/swiftui/dropproposal/operationoutsideapplication
+
+- https://developer.apple.com/documentation/swiftui/dropsession
+  - https://developer.apple.com/documentation/swiftui/dropsession/id-swift.property
+  - https://developer.apple.com/documentation/swiftui/dropsession/id-swift.struct
+  - https://developer.apple.com/documentation/swiftui/dropsession/id-swift.struct/matches(_:)
+  - https://developer.apple.com/documentation/swiftui/dropsession/itemscount
+  - https://developer.apple.com/documentation/swiftui/dropsession/localsession-swift.property
+  - https://developer.apple.com/documentation/swiftui/dropsession/localsession-swift.struct
+  - https://developer.apple.com/documentation/swiftui/dropsession/localsession-swift.struct/draggeditemids(for:)
+  - https://developer.apple.com/documentation/swiftui/dropsession/location
+  - https://developer.apple.com/documentation/swiftui/dropsession/phase-swift.enum
+  - https://developer.apple.com/documentation/swiftui/dropsession/phase-swift.enum/active
+  - https://developer.apple.com/documentation/swiftui/dropsession/phase-swift.enum/datatransfercompleted
+  - https://developer.apple.com/documentation/swiftui/dropsession/phase-swift.enum/ended(_:)
+  - https://developer.apple.com/documentation/swiftui/dropsession/phase-swift.enum/entering
+  - https://developer.apple.com/documentation/swiftui/dropsession/phase-swift.enum/exiting
+  - https://developer.apple.com/documentation/swiftui/dropsession/phase-swift.property
+  - https://developer.apple.com/documentation/swiftui/dropsession/size
+  - https://developer.apple.com/documentation/swiftui/dropsession/suggestedoperations
+
+- https://developer.apple.com/documentation/swiftui/dragdroppreviewsformation
+  - https://developer.apple.com/documentation/swiftui/dragdroppreviewsformation/default
+  - https://developer.apple.com/documentation/swiftui/dragdroppreviewsformation/list
+  - https://developer.apple.com/documentation/swiftui/dragdroppreviewsformation/none
+  - https://developer.apple.com/documentation/swiftui/dragdroppreviewsformation/pile
+  - https://developer.apple.com/documentation/swiftui/dragdroppreviewsformation/stack

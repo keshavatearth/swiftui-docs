@@ -1,0 +1,5 @@
+https://developer.apple.com/documentation/swiftui/subscriptionview
+https://developer.apple.com/documentation/swiftui/subscriptionview/action
+https://developer.apple.com/documentation/swiftui/subscriptionview/content
+https://developer.apple.com/documentation/swiftui/subscriptionview/init(content:publisher:action:)
+https://developer.apple.com/documentation/swiftui/subscriptionview/publisher

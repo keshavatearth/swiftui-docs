@@ -1,0 +1,8 @@
+https://developer.apple.com/documentation/swiftui/verticaldirection
+https://developer.apple.com/documentation/swiftui/verticaldirection/down
+https://developer.apple.com/documentation/swiftui/verticaldirection/set
+https://developer.apple.com/documentation/swiftui/verticaldirection/set/all
+https://developer.apple.com/documentation/swiftui/verticaldirection/set/down
+https://developer.apple.com/documentation/swiftui/verticaldirection/set/init(_:)
+https://developer.apple.com/documentation/swiftui/verticaldirection/set/up
+https://developer.apple.com/documentation/swiftui/verticaldirection/up

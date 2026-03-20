@@ -1,0 +1,3 @@
+https://developer.apple.com/documentation/swiftui/chirality
+https://developer.apple.com/documentation/swiftui/chirality/left
+https://developer.apple.com/documentation/swiftui/chirality/right

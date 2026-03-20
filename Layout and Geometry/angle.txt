@@ -1,0 +1,10 @@
+https://developer.apple.com/documentation/swiftui/angle
+https://developer.apple.com/documentation/swiftui/angle/degrees
+https://developer.apple.com/documentation/swiftui/angle/degrees(_:)
+https://developer.apple.com/documentation/swiftui/angle/init()
+https://developer.apple.com/documentation/swiftui/angle/init(_:)
+https://developer.apple.com/documentation/swiftui/angle/init(degrees:)
+https://developer.apple.com/documentation/swiftui/angle/init(radians:)
+https://developer.apple.com/documentation/swiftui/angle/radians
+https://developer.apple.com/documentation/swiftui/angle/radians(_:)
+https://developer.apple.com/documentation/swiftui/angle/zero

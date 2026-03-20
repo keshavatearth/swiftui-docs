@@ -1,0 +1,5 @@
+https://developer.apple.com/documentation/swiftui/writingtoolsbehavior
+https://developer.apple.com/documentation/swiftui/writingtoolsbehavior/automatic
+https://developer.apple.com/documentation/swiftui/writingtoolsbehavior/complete
+https://developer.apple.com/documentation/swiftui/writingtoolsbehavior/disabled
+https://developer.apple.com/documentation/swiftui/writingtoolsbehavior/limited

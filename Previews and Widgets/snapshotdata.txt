@@ -1,0 +1,9 @@
+https://developer.apple.com/documentation/swiftui/snapshotdata
+https://developer.apple.com/documentation/swiftui/snapshotdata/identifier
+https://developer.apple.com/documentation/swiftui/snapshotdata/reason
+https://developer.apple.com/documentation/swiftui/snapshotdata/snapshotreason
+https://developer.apple.com/documentation/swiftui/snapshotdata/snapshotreason/appbackgrounded
+https://developer.apple.com/documentation/swiftui/snapshotdata/snapshotreason/appscheduled
+https://developer.apple.com/documentation/swiftui/snapshotdata/snapshotreason/complicationupdate
+https://developer.apple.com/documentation/swiftui/snapshotdata/snapshotreason/prelaunch
+https://developer.apple.com/documentation/swiftui/snapshotdata/snapshotreason/returntodefaultstate

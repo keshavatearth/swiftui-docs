@@ -1,0 +1,4 @@
+https://developer.apple.com/documentation/swiftui/textinputdictationbehavior
+https://developer.apple.com/documentation/swiftui/textinputdictationbehavior/automatic
+https://developer.apple.com/documentation/swiftui/textinputdictationbehavior/inline(activation:)
+https://developer.apple.com/documentation/swiftui/textinputdictationbehavior/preventdictation

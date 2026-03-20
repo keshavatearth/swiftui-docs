@@ -1,0 +1,33 @@
+- https://developer.apple.com/documentation/swiftui/spring
+  - https://developer.apple.com/documentation/swiftui/spring/bounce
+  - https://developer.apple.com/documentation/swiftui/spring/bouncy
+  - https://developer.apple.com/documentation/swiftui/spring/bouncy(duration:extrabounce:)
+  - https://developer.apple.com/documentation/swiftui/spring/damping
+  - https://developer.apple.com/documentation/swiftui/spring/dampingratio
+  - https://developer.apple.com/documentation/swiftui/spring/duration
+  - https://developer.apple.com/documentation/swiftui/spring/force(fromvalue:tovalue:position:velocity:)
+  - https://developer.apple.com/documentation/swiftui/spring/force(target:position:velocity:)
+  - https://developer.apple.com/documentation/swiftui/spring/init(duration:bounce:)
+  - https://developer.apple.com/documentation/swiftui/spring/init(mass:stiffness:damping:allowoverdamping:)
+  - https://developer.apple.com/documentation/swiftui/spring/init(response:dampingratio:)
+  - https://developer.apple.com/documentation/swiftui/spring/init(settlingduration:dampingratio:epsilon:)
+  - https://developer.apple.com/documentation/swiftui/spring/mass
+  - https://developer.apple.com/documentation/swiftui/spring/response
+  - https://developer.apple.com/documentation/swiftui/spring/settlingduration
+  - https://developer.apple.com/documentation/swiftui/spring/settlingduration(fromvalue:tovalue:initialvelocity:epsilon:)
+  - https://developer.apple.com/documentation/swiftui/spring/settlingduration(target:initialvelocity:epsilon:)
+  - https://developer.apple.com/documentation/swiftui/spring/smooth
+  - https://developer.apple.com/documentation/swiftui/spring/smooth(duration:extrabounce:)
+  - https://developer.apple.com/documentation/swiftui/spring/snappy
+  - https://developer.apple.com/documentation/swiftui/spring/snappy(duration:extrabounce:)
+  - https://developer.apple.com/documentation/swiftui/spring/stiffness
+  - https://developer.apple.com/documentation/swiftui/spring/update(value:velocity:target:deltatime:)
+  - https://developer.apple.com/documentation/swiftui/spring/value(fromvalue:tovalue:initialvelocity:time:)
+  - https://developer.apple.com/documentation/swiftui/spring/value(target:initialvelocity:time:)
+  - https://developer.apple.com/documentation/swiftui/spring/velocity(fromvalue:tovalue:initialvelocity:time:)
+  - https://developer.apple.com/documentation/swiftui/spring/velocity(target:initialvelocity:time:)
+
+- https://developer.apple.com/documentation/swiftui/springloadingbehavior
+  - https://developer.apple.com/documentation/swiftui/springloadingbehavior/automatic
+  - https://developer.apple.com/documentation/swiftui/springloadingbehavior/disabled
+  - https://developer.apple.com/documentation/swiftui/springloadingbehavior/enabled

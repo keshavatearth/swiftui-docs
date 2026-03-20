@@ -1,0 +1,5 @@
+https://developer.apple.com/documentation/swiftui/app
+https://developer.apple.com/documentation/swiftui/app/body-swift.associatedtype
+https://developer.apple.com/documentation/swiftui/app/body-swift.property
+https://developer.apple.com/documentation/swiftui/app/init()
+https://developer.apple.com/documentation/swiftui/app/main()

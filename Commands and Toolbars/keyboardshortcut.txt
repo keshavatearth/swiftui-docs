@@ -1,0 +1,12 @@
+https://developer.apple.com/documentation/swiftui/keyboardshortcut
+https://developer.apple.com/documentation/swiftui/keyboardshortcut/cancelaction
+https://developer.apple.com/documentation/swiftui/keyboardshortcut/defaultaction
+https://developer.apple.com/documentation/swiftui/keyboardshortcut/init(_:modifiers:)
+https://developer.apple.com/documentation/swiftui/keyboardshortcut/init(_:modifiers:localization:)
+https://developer.apple.com/documentation/swiftui/keyboardshortcut/key
+https://developer.apple.com/documentation/swiftui/keyboardshortcut/localization-swift.property
+https://developer.apple.com/documentation/swiftui/keyboardshortcut/localization-swift.struct
+https://developer.apple.com/documentation/swiftui/keyboardshortcut/localization-swift.struct/automatic
+https://developer.apple.com/documentation/swiftui/keyboardshortcut/localization-swift.struct/custom
+https://developer.apple.com/documentation/swiftui/keyboardshortcut/localization-swift.struct/withoutmirroring
+https://developer.apple.com/documentation/swiftui/keyboardshortcut/modifiers

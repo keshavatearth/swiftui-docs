@@ -1,0 +1,65 @@
+- https://developer.apple.com/documentation/swiftui/attributedtextformatting
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/anydefinition
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/anydefinition/init(_:)
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/attributecontainerproxy
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/attributecontainerproxy/scoped
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/attributecontainerproxy/scoped/subscript(dynamicmember:)
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/attributecontainerproxy/subscript(_:)
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/attributecontainerproxy/subscript(dynamicmember:)
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/definitionbuilder
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/definitionbuilder/buildblock()
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/definitionbuilder/buildblock(_:)
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/definitionbuilder/buildblock(_:_:)
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/definitionbuilder/buildeither(first:)
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/definitionbuilder/buildeither(second:)
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/definitionbuilder/buildexpression(_:)
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/definitionbuilder/buildif(_:)
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/definitionbuilder/buildlimitedavailability(_:)
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/emptydefinition
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/emptydefinition/init()
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/transferable
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/transferable/init(text:in:)
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/tupledefinition
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/tupledefinition/init(definition:)
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/valueconstraint
+  - https://developer.apple.com/documentation/swiftui/attributedtextformatting/valueconstraint/init(for:values:default:)
+
+- https://developer.apple.com/documentation/swiftui/attributedtextformattingdefinition
+  - https://developer.apple.com/documentation/swiftui/attributedtextformattingdefinition/body-1b01t
+  - https://developer.apple.com/documentation/swiftui/attributedtextformattingdefinition/body-48m9l
+  - https://developer.apple.com/documentation/swiftui/attributedtextformattingdefinition/body-swift.associatedtype
+  - https://developer.apple.com/documentation/swiftui/attributedtextformattingdefinition/constrain(_:)
+  - https://developer.apple.com/documentation/swiftui/attributedtextformattingdefinition/scope
+  - https://developer.apple.com/documentation/swiftui/attributedtextformattingdefinition/valueconstraint
+
+- https://developer.apple.com/documentation/swiftui/attributedtextvalueconstraint
+  - https://developer.apple.com/documentation/swiftui/attributedtextvalueconstraint/attributekey
+  - https://developer.apple.com/documentation/swiftui/attributedtextvalueconstraint/attributes
+  - https://developer.apple.com/documentation/swiftui/attributedtextvalueconstraint/constrain(_:)
+
+- https://developer.apple.com/documentation/swiftui/systemformatstyle
+  - https://developer.apple.com/documentation/swiftui/systemformatstyle/dateoffset
+  - https://developer.apple.com/documentation/swiftui/systemformatstyle/dateoffset/calendar(_:)
+  - https://developer.apple.com/documentation/swiftui/systemformatstyle/dateoffset/init(to:allowedfields:maxfieldcount:sign:)
+  - https://developer.apple.com/documentation/swiftui/systemformatstyle/datereference
+  - https://developer.apple.com/documentation/swiftui/systemformatstyle/datereference/calendar(_:)
+  - https://developer.apple.com/documentation/swiftui/systemformatstyle/datereference/init(to:allowedfields:maxfieldcount:thresholdfield:)
+  - https://developer.apple.com/documentation/swiftui/systemformatstyle/stopwatch
+  - https://developer.apple.com/documentation/swiftui/systemformatstyle/stopwatch/init(startingat:showshours:maxfieldcount:maxprecision:)
+  - https://developer.apple.com/documentation/swiftui/systemformatstyle/timer
+  - https://developer.apple.com/documentation/swiftui/systemformatstyle/timer/init(countingdownin:showshours:maxfieldcount:maxprecision:)
+  - https://developer.apple.com/documentation/swiftui/systemformatstyle/timer/init(countingupin:showshours:maxfieldcount:maxprecision:)
+
+- https://developer.apple.com/documentation/swiftui/textattribute
+
+- https://developer.apple.com/documentation/swiftui/textformattingcommands
+  - https://developer.apple.com/documentation/swiftui/textformattingcommands/init()
+
+- https://developer.apple.com/documentation/swiftui/textinputformattingcontrolplacement
+  - https://developer.apple.com/documentation/swiftui/textinputformattingcontrolplacement/set
+  - https://developer.apple.com/documentation/swiftui/textinputformattingcontrolplacement/set/accessorybar
+  - https://developer.apple.com/documentation/swiftui/textinputformattingcontrolplacement/set/all
+  - https://developer.apple.com/documentation/swiftui/textinputformattingcontrolplacement/set/contextmenu
+  - https://developer.apple.com/documentation/swiftui/textinputformattingcontrolplacement/set/default
+  - https://developer.apple.com/documentation/swiftui/textinputformattingcontrolplacement/set/fontpanel
+  - https://developer.apple.com/documentation/swiftui/textinputformattingcontrolplacement/set/inputassistant

@@ -1,0 +1,37 @@
+- https://developer.apple.com/documentation/swiftui/shader
+  - https://developer.apple.com/documentation/swiftui/shader/argument
+  - https://developer.apple.com/documentation/swiftui/shader/argument/boundingrect
+  - https://developer.apple.com/documentation/swiftui/shader/argument/color(_:)
+  - https://developer.apple.com/documentation/swiftui/shader/argument/colorarray(_:)
+  - https://developer.apple.com/documentation/swiftui/shader/argument/data(_:)
+  - https://developer.apple.com/documentation/swiftui/shader/argument/float(_:)
+  - https://developer.apple.com/documentation/swiftui/shader/argument/float2(_:)
+  - https://developer.apple.com/documentation/swiftui/shader/argument/float2(_:_:)
+  - https://developer.apple.com/documentation/swiftui/shader/argument/float3(_:_:_:)
+  - https://developer.apple.com/documentation/swiftui/shader/argument/float4(_:_:_:_:)
+  - https://developer.apple.com/documentation/swiftui/shader/argument/floatarray(_:)
+  - https://developer.apple.com/documentation/swiftui/shader/argument/image(_:)
+  - https://developer.apple.com/documentation/swiftui/shader/arguments
+  - https://developer.apple.com/documentation/swiftui/shader/compile(as:)
+  - https://developer.apple.com/documentation/swiftui/shader/ditherscolor
+  - https://developer.apple.com/documentation/swiftui/shader/function
+  - https://developer.apple.com/documentation/swiftui/shader/init(function:arguments:)
+  - https://developer.apple.com/documentation/swiftui/shader/usagetype
+  - https://developer.apple.com/documentation/swiftui/shader/usagetype/coloreffect
+  - https://developer.apple.com/documentation/swiftui/shader/usagetype/distortioneffect
+  - https://developer.apple.com/documentation/swiftui/shader/usagetype/layereffect
+  - https://developer.apple.com/documentation/swiftui/shader/usagetype/shapestyle
+
+- https://developer.apple.com/documentation/swiftui/shaderfunction
+  - https://developer.apple.com/documentation/swiftui/shaderfunction/dynamicallycall(witharguments:)
+  - https://developer.apple.com/documentation/swiftui/shaderfunction/init(library:name:)
+  - https://developer.apple.com/documentation/swiftui/shaderfunction/library
+  - https://developer.apple.com/documentation/swiftui/shaderfunction/name
+
+- https://developer.apple.com/documentation/swiftui/shaderlibrary
+  - https://developer.apple.com/documentation/swiftui/shaderlibrary/bundle(_:)
+  - https://developer.apple.com/documentation/swiftui/shaderlibrary/default
+  - https://developer.apple.com/documentation/swiftui/shaderlibrary/init(data:)
+  - https://developer.apple.com/documentation/swiftui/shaderlibrary/init(url:)
+  - https://developer.apple.com/documentation/swiftui/shaderlibrary/subscript(dynamicmember:)-swift.subscript
+  - https://developer.apple.com/documentation/swiftui/shaderlibrary/subscript(dynamicmember:)-swift.type.subscript

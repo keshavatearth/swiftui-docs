@@ -1,0 +1,11 @@
+https://developer.apple.com/documentation/swiftui/eventmodifiers
+https://developer.apple.com/documentation/swiftui/eventmodifiers/all
+https://developer.apple.com/documentation/swiftui/eventmodifiers/capslock
+https://developer.apple.com/documentation/swiftui/eventmodifiers/command
+https://developer.apple.com/documentation/swiftui/eventmodifiers/control
+https://developer.apple.com/documentation/swiftui/eventmodifiers/function
+https://developer.apple.com/documentation/swiftui/eventmodifiers/init(rawvalue:)
+https://developer.apple.com/documentation/swiftui/eventmodifiers/numericpad
+https://developer.apple.com/documentation/swiftui/eventmodifiers/option
+https://developer.apple.com/documentation/swiftui/eventmodifiers/rawvalue
+https://developer.apple.com/documentation/swiftui/eventmodifiers/shift

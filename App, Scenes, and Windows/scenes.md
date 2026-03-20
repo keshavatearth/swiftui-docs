@@ -1,0 +1,81 @@
+- https://developer.apple.com/documentation/swiftui/scene
+  - https://developer.apple.com/documentation/swiftui/scene/backgroundtask(_:action:)
+  - https://developer.apple.com/documentation/swiftui/scene/body-swift.associatedtype
+  - https://developer.apple.com/documentation/swiftui/scene/body-swift.property
+  - https://developer.apple.com/documentation/swiftui/scene/commands(content:)
+  - https://developer.apple.com/documentation/swiftui/scene/commandsremoved()
+  - https://developer.apple.com/documentation/swiftui/scene/commandsreplaced(content:)
+  - https://developer.apple.com/documentation/swiftui/scene/defaultappstorage(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/defaultlaunchbehavior(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/defaultposition(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/defaultsize(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/defaultsize(_:in:)
+  - https://developer.apple.com/documentation/swiftui/scene/defaultsize(width:height:)
+  - https://developer.apple.com/documentation/swiftui/scene/defaultsize(width:height:depth:)
+  - https://developer.apple.com/documentation/swiftui/scene/defaultsize(width:height:depth:in:)
+  - https://developer.apple.com/documentation/swiftui/scene/defaultwindowplacement(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/defaultworldscaling(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/dialogicon(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/dialogseverity(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/dialogsuppressiontoggle(_:issuppressed:)
+  - https://developer.apple.com/documentation/swiftui/scene/dialogsuppressiontoggle(issuppressed:)
+  - https://developer.apple.com/documentation/swiftui/scene/documentbrowsercontextmenu(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/environment(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/environment(_:_:)
+  - https://developer.apple.com/documentation/swiftui/scene/environmentobject(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/handlesexternalevents(matching:)
+  - https://developer.apple.com/documentation/swiftui/scene/immersionstyle(selection:in:)
+  - https://developer.apple.com/documentation/swiftui/scene/immersivecontentbrightness(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/immersiveenvironmentbehavior(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/keyboardshortcut(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/keyboardshortcut(_:modifiers:localization:)
+  - https://developer.apple.com/documentation/swiftui/scene/menubarextrastyle(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/modelcontainer(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/modelcontainer(for:inmemory:isautosaveenabled:isundoenabled:onsetup:)
+  - https://developer.apple.com/documentation/swiftui/scene/modelcontext(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/onchange(of:initial:_:)
+  - https://developer.apple.com/documentation/swiftui/scene/onchange(of:perform:)
+  - https://developer.apple.com/documentation/swiftui/scene/persistentsystemoverlays(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/restorationbehavior(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/transformenvironment(_:transform:)
+  - https://developer.apple.com/documentation/swiftui/scene/upperlimbvisibility(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/volumeworldalignment(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/windowbackgrounddragbehavior(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/windowidealplacement(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/windowidealsize(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/windowlevel(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/windowmanagerrole(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/windowresizability(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/windowstyle(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/windowtoolbarlabelstyle(_:)
+  - https://developer.apple.com/documentation/swiftui/scene/windowtoolbarlabelstyle(fixed:)
+  - https://developer.apple.com/documentation/swiftui/scene/windowtoolbarstyle(_:)
+
+- https://developer.apple.com/documentation/swiftui/scenebuilder
+  - https://developer.apple.com/documentation/swiftui/scenebuilder/buildblock(_:)
+  - https://developer.apple.com/documentation/swiftui/scenebuilder/buildexpression(_:)
+  - https://developer.apple.com/documentation/swiftui/scenebuilder/buildlimitedavailability(_:)
+  - https://developer.apple.com/documentation/swiftui/scenebuilder/buildoptional(_:)
+
+- https://developer.apple.com/documentation/swiftui/scenelaunchbehavior
+  - https://developer.apple.com/documentation/swiftui/scenelaunchbehavior/automatic
+  - https://developer.apple.com/documentation/swiftui/scenelaunchbehavior/presented
+  - https://developer.apple.com/documentation/swiftui/scenelaunchbehavior/suppressed
+
+- https://developer.apple.com/documentation/swiftui/scenepadding
+  - https://developer.apple.com/documentation/swiftui/scenepadding/minimum
+  - https://developer.apple.com/documentation/swiftui/scenepadding/navigationbar
+
+- https://developer.apple.com/documentation/swiftui/scenephase
+  - https://developer.apple.com/documentation/swiftui/scenephase/active
+  - https://developer.apple.com/documentation/swiftui/scenephase/background
+  - https://developer.apple.com/documentation/swiftui/scenephase/inactive
+
+- https://developer.apple.com/documentation/swiftui/scenerestorationbehavior
+  - https://developer.apple.com/documentation/swiftui/scenerestorationbehavior/automatic
+  - https://developer.apple.com/documentation/swiftui/scenerestorationbehavior/disabled
+
+- https://developer.apple.com/documentation/swiftui/scenes
+
+- https://developer.apple.com/documentation/swiftui/wknotificationscene
+  - https://developer.apple.com/documentation/swiftui/wknotificationscene/init(controller:category:)

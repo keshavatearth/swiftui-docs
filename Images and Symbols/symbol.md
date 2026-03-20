@@ -1,0 +1,23 @@
+- https://developer.apple.com/documentation/swiftui/symbolrenderingmode
+  - https://developer.apple.com/documentation/swiftui/symbolrenderingmode/hierarchical
+  - https://developer.apple.com/documentation/swiftui/symbolrenderingmode/monochrome
+  - https://developer.apple.com/documentation/swiftui/symbolrenderingmode/multicolor
+  - https://developer.apple.com/documentation/swiftui/symbolrenderingmode/palette
+
+- https://developer.apple.com/documentation/swiftui/symbolvariablevaluemode
+  - https://developer.apple.com/documentation/swiftui/symbolvariablevaluemode/color
+  - https://developer.apple.com/documentation/swiftui/symbolvariablevaluemode/draw
+
+- https://developer.apple.com/documentation/swiftui/symbolvariants
+  - https://developer.apple.com/documentation/swiftui/symbolvariants/circle-swift.property
+  - https://developer.apple.com/documentation/swiftui/symbolvariants/circle-swift.type.property
+  - https://developer.apple.com/documentation/swiftui/symbolvariants/contains(_:)
+  - https://developer.apple.com/documentation/swiftui/symbolvariants/fill-swift.property
+  - https://developer.apple.com/documentation/swiftui/symbolvariants/fill-swift.type.property
+  - https://developer.apple.com/documentation/swiftui/symbolvariants/none
+  - https://developer.apple.com/documentation/swiftui/symbolvariants/rectangle-swift.property
+  - https://developer.apple.com/documentation/swiftui/symbolvariants/rectangle-swift.type.property
+  - https://developer.apple.com/documentation/swiftui/symbolvariants/slash-swift.property
+  - https://developer.apple.com/documentation/swiftui/symbolvariants/slash-swift.type.property
+  - https://developer.apple.com/documentation/swiftui/symbolvariants/square-swift.property
+  - https://developer.apple.com/documentation/swiftui/symbolvariants/square-swift.type.property

@@ -1,0 +1,3 @@
+https://developer.apple.com/documentation/swiftui/spacersizing
+https://developer.apple.com/documentation/swiftui/spacersizing/fixed
+https://developer.apple.com/documentation/swiftui/spacersizing/flexible

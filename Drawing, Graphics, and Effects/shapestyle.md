@@ -1,0 +1,94 @@
+- https://developer.apple.com/documentation/swiftui/anyshapestyle
+  - https://developer.apple.com/documentation/swiftui/anyshapestyle/init(_:)
+
+- https://developer.apple.com/documentation/swiftui/fillshapestyle
+  - https://developer.apple.com/documentation/swiftui/fillshapestyle/init()
+
+- https://developer.apple.com/documentation/swiftui/hierarchicalshapestyle
+  - https://developer.apple.com/documentation/swiftui/hierarchicalshapestyle/primary
+  - https://developer.apple.com/documentation/swiftui/hierarchicalshapestyle/quaternary
+  - https://developer.apple.com/documentation/swiftui/hierarchicalshapestyle/quinary
+  - https://developer.apple.com/documentation/swiftui/hierarchicalshapestyle/secondary
+  - https://developer.apple.com/documentation/swiftui/hierarchicalshapestyle/tertiary
+
+- https://developer.apple.com/documentation/swiftui/placeholdertextshapestyle
+  - https://developer.apple.com/documentation/swiftui/placeholdertextshapestyle/init()
+
+- https://developer.apple.com/documentation/swiftui/selectionshapestyle
+  - https://developer.apple.com/documentation/swiftui/selectionshapestyle/init()
+
+- https://developer.apple.com/documentation/swiftui/separatorshapestyle
+  - https://developer.apple.com/documentation/swiftui/separatorshapestyle/init()
+
+- https://developer.apple.com/documentation/swiftui/shapestyle
+  - https://developer.apple.com/documentation/swiftui/shapestyle/angulargradient(_:center:startangle:endangle:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/angulargradient(colors:center:startangle:endangle:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/angulargradient(stops:center:startangle:endangle:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/background
+  - https://developer.apple.com/documentation/swiftui/shapestyle/bar
+  - https://developer.apple.com/documentation/swiftui/shapestyle/black
+  - https://developer.apple.com/documentation/swiftui/shapestyle/blendmode(_:)-swift.method
+  - https://developer.apple.com/documentation/swiftui/shapestyle/blendmode(_:)-swift.type.method
+  - https://developer.apple.com/documentation/swiftui/shapestyle/blue
+  - https://developer.apple.com/documentation/swiftui/shapestyle/body
+  - https://developer.apple.com/documentation/swiftui/shapestyle/brown
+  - https://developer.apple.com/documentation/swiftui/shapestyle/clear
+  - https://developer.apple.com/documentation/swiftui/shapestyle/conicgradient(_:center:angle:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/conicgradient(colors:center:angle:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/conicgradient(stops:center:angle:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/cyan
+  - https://developer.apple.com/documentation/swiftui/shapestyle/ellipticalgradient(_:center:startradiusfraction:endradiusfraction:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/ellipticalgradient(colors:center:startradiusfraction:endradiusfraction:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/ellipticalgradient(stops:center:startradiusfraction:endradiusfraction:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/fill
+  - https://developer.apple.com/documentation/swiftui/shapestyle/foreground
+  - https://developer.apple.com/documentation/swiftui/shapestyle/gray
+  - https://developer.apple.com/documentation/swiftui/shapestyle/green
+  - https://developer.apple.com/documentation/swiftui/shapestyle/image(_:sourcerect:scale:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/in(_:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/indigo
+  - https://developer.apple.com/documentation/swiftui/shapestyle/lineargradient(_:startpoint:endpoint:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/lineargradient(colors:startpoint:endpoint:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/lineargradient(stops:startpoint:endpoint:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/link
+  - https://developer.apple.com/documentation/swiftui/shapestyle/materialactiveappearance(_:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/mint
+  - https://developer.apple.com/documentation/swiftui/shapestyle/opacity(_:)-swift.method
+  - https://developer.apple.com/documentation/swiftui/shapestyle/opacity(_:)-swift.type.method
+  - https://developer.apple.com/documentation/swiftui/shapestyle/orange
+  - https://developer.apple.com/documentation/swiftui/shapestyle/pink
+  - https://developer.apple.com/documentation/swiftui/shapestyle/placeholder
+  - https://developer.apple.com/documentation/swiftui/shapestyle/primary
+  - https://developer.apple.com/documentation/swiftui/shapestyle/purple
+  - https://developer.apple.com/documentation/swiftui/shapestyle/quaternary-swift.property
+  - https://developer.apple.com/documentation/swiftui/shapestyle/quaternary-swift.type.property
+  - https://developer.apple.com/documentation/swiftui/shapestyle/quinary-swift.property
+  - https://developer.apple.com/documentation/swiftui/shapestyle/quinary-swift.type.property
+  - https://developer.apple.com/documentation/swiftui/shapestyle/radialgradient(_:center:startradius:endradius:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/radialgradient(colors:center:startradius:endradius:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/radialgradient(stops:center:startradius:endradius:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/red
+  - https://developer.apple.com/documentation/swiftui/shapestyle/regularmaterial
+  - https://developer.apple.com/documentation/swiftui/shapestyle/resolve(in:)
+  - https://developer.apple.com/documentation/swiftui/shapestyle/resolve(in:)-6feyg
+  - https://developer.apple.com/documentation/swiftui/shapestyle/resolved
+  - https://developer.apple.com/documentation/swiftui/shapestyle/secondary-swift.property
+  - https://developer.apple.com/documentation/swiftui/shapestyle/secondary-swift.type.property
+  - https://developer.apple.com/documentation/swiftui/shapestyle/selection
+  - https://developer.apple.com/documentation/swiftui/shapestyle/separator
+  - https://developer.apple.com/documentation/swiftui/shapestyle/shadow(_:)-swift.method
+  - https://developer.apple.com/documentation/swiftui/shapestyle/shadow(_:)-swift.type.method
+  - https://developer.apple.com/documentation/swiftui/shapestyle/teal
+  - https://developer.apple.com/documentation/swiftui/shapestyle/tertiary-swift.property
+  - https://developer.apple.com/documentation/swiftui/shapestyle/tertiary-swift.type.property
+  - https://developer.apple.com/documentation/swiftui/shapestyle/thickmaterial
+  - https://developer.apple.com/documentation/swiftui/shapestyle/thinmaterial
+  - https://developer.apple.com/documentation/swiftui/shapestyle/tint
+  - https://developer.apple.com/documentation/swiftui/shapestyle/ultrathickmaterial
+  - https://developer.apple.com/documentation/swiftui/shapestyle/ultrathinmaterial
+  - https://developer.apple.com/documentation/swiftui/shapestyle/white
+  - https://developer.apple.com/documentation/swiftui/shapestyle/windowbackground
+  - https://developer.apple.com/documentation/swiftui/shapestyle/yellow
+
+- https://developer.apple.com/documentation/swiftui/tintshapestyle
+  - https://developer.apple.com/documentation/swiftui/tintshapestyle/init()

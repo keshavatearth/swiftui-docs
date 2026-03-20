@@ -1,0 +1,4 @@
+https://developer.apple.com/documentation/swiftui/touchbaritempresence
+https://developer.apple.com/documentation/swiftui/touchbaritempresence/default(_:)
+https://developer.apple.com/documentation/swiftui/touchbaritempresence/optional(_:)
+https://developer.apple.com/documentation/swiftui/touchbaritempresence/required(_:)

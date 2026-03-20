@@ -1,0 +1,52 @@
+- https://developer.apple.com/documentation/swiftui/manipulable
+  - https://developer.apple.com/documentation/swiftui/manipulable/event
+  - https://developer.apple.com/documentation/swiftui/manipulable/event/phase-swift.enum
+  - https://developer.apple.com/documentation/swiftui/manipulable/event/phase-swift.enum/active(_:)
+  - https://developer.apple.com/documentation/swiftui/manipulable/event/phase-swift.enum/ended(_:)
+  - https://developer.apple.com/documentation/swiftui/manipulable/event/phase-swift.enum/failed
+  - https://developer.apple.com/documentation/swiftui/manipulable/event/phase-swift.property
+  - https://developer.apple.com/documentation/swiftui/manipulable/event/value-swift.property
+  - https://developer.apple.com/documentation/swiftui/manipulable/event/value-swift.struct
+  - https://developer.apple.com/documentation/swiftui/manipulable/event/value-swift.struct/frame
+  - https://developer.apple.com/documentation/swiftui/manipulable/event/value-swift.struct/inputdevices
+  - https://developer.apple.com/documentation/swiftui/manipulable/event/value-swift.struct/interactionpoint
+  - https://developer.apple.com/documentation/swiftui/manipulable/event/value-swift.struct/timestamp
+  - https://developer.apple.com/documentation/swiftui/manipulable/event/value-swift.struct/transform
+  - https://developer.apple.com/documentation/swiftui/manipulable/gesturestate
+  - https://developer.apple.com/documentation/swiftui/manipulable/gesturestate/init(transform:)
+  - https://developer.apple.com/documentation/swiftui/manipulable/gesturestate/isactive
+  - https://developer.apple.com/documentation/swiftui/manipulable/gesturestate/transform
+  - https://developer.apple.com/documentation/swiftui/manipulable/inertia
+  - https://developer.apple.com/documentation/swiftui/manipulable/inertia/high
+  - https://developer.apple.com/documentation/swiftui/manipulable/inertia/low
+  - https://developer.apple.com/documentation/swiftui/manipulable/inertia/medium
+  - https://developer.apple.com/documentation/swiftui/manipulable/inertia/none
+  - https://developer.apple.com/documentation/swiftui/manipulable/inputdevice
+  - https://developer.apple.com/documentation/swiftui/manipulable/inputdevice/chirality-swift.enum
+  - https://developer.apple.com/documentation/swiftui/manipulable/inputdevice/chirality-swift.enum/left
+  - https://developer.apple.com/documentation/swiftui/manipulable/inputdevice/chirality-swift.enum/right
+  - https://developer.apple.com/documentation/swiftui/manipulable/inputdevice/chirality-swift.property
+  - https://developer.apple.com/documentation/swiftui/manipulable/inputdevice/kind-swift.enum
+  - https://developer.apple.com/documentation/swiftui/manipulable/inputdevice/kind-swift.enum/directpinch
+  - https://developer.apple.com/documentation/swiftui/manipulable/inputdevice/kind-swift.enum/indirectpinch
+  - https://developer.apple.com/documentation/swiftui/manipulable/inputdevice/kind-swift.enum/pointer
+  - https://developer.apple.com/documentation/swiftui/manipulable/inputdevice/kind-swift.property
+  - https://developer.apple.com/documentation/swiftui/manipulable/inputdevice/pose
+  - https://developer.apple.com/documentation/swiftui/manipulable/operation
+  - https://developer.apple.com/documentation/swiftui/manipulable/operation/primaryrotation
+  - https://developer.apple.com/documentation/swiftui/manipulable/operation/scale
+  - https://developer.apple.com/documentation/swiftui/manipulable/operation/secondaryrotation
+  - https://developer.apple.com/documentation/swiftui/manipulable/operation/set
+  - https://developer.apple.com/documentation/swiftui/manipulable/operation/set/all
+  - https://developer.apple.com/documentation/swiftui/manipulable/operation/set/init(_:)
+  - https://developer.apple.com/documentation/swiftui/manipulable/operation/set/primaryrotation
+  - https://developer.apple.com/documentation/swiftui/manipulable/operation/set/scale
+  - https://developer.apple.com/documentation/swiftui/manipulable/operation/set/secondaryrotation
+  - https://developer.apple.com/documentation/swiftui/manipulable/operation/set/translate
+  - https://developer.apple.com/documentation/swiftui/manipulable/operation/translate
+
+- https://developer.apple.com/documentation/swiftui/manipulablemodifier
+
+- https://developer.apple.com/documentation/swiftui/manipulablerespondermodifier
+
+- https://developer.apple.com/documentation/swiftui/manipulabletransformbindingmodifier

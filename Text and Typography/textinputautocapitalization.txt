@@ -1,0 +1,6 @@
+https://developer.apple.com/documentation/swiftui/textinputautocapitalization
+https://developer.apple.com/documentation/swiftui/textinputautocapitalization/characters
+https://developer.apple.com/documentation/swiftui/textinputautocapitalization/init(_:)
+https://developer.apple.com/documentation/swiftui/textinputautocapitalization/never
+https://developer.apple.com/documentation/swiftui/textinputautocapitalization/sentences
+https://developer.apple.com/documentation/swiftui/textinputautocapitalization/words

@@ -1,0 +1,15 @@
+https://developer.apple.com/documentation/swiftui/squareazimuth
+https://developer.apple.com/documentation/swiftui/squareazimuth/back
+https://developer.apple.com/documentation/swiftui/squareazimuth/front
+https://developer.apple.com/documentation/swiftui/squareazimuth/init(closesttoazimuth:)
+https://developer.apple.com/documentation/swiftui/squareazimuth/left
+https://developer.apple.com/documentation/swiftui/squareazimuth/orientation
+https://developer.apple.com/documentation/swiftui/squareazimuth/right
+https://developer.apple.com/documentation/swiftui/squareazimuth/set
+https://developer.apple.com/documentation/swiftui/squareazimuth/set/all
+https://developer.apple.com/documentation/swiftui/squareazimuth/set/back
+https://developer.apple.com/documentation/swiftui/squareazimuth/set/contains(_:)
+https://developer.apple.com/documentation/swiftui/squareazimuth/set/front
+https://developer.apple.com/documentation/swiftui/squareazimuth/set/init(_:)
+https://developer.apple.com/documentation/swiftui/squareazimuth/set/left
+https://developer.apple.com/documentation/swiftui/squareazimuth/set/right

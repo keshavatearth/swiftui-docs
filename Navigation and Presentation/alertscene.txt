@@ -1,0 +1,5 @@
+https://developer.apple.com/documentation/swiftui/alertscene
+https://developer.apple.com/documentation/swiftui/alertscene/init(_:ispresented:actions:)
+https://developer.apple.com/documentation/swiftui/alertscene/init(_:ispresented:actions:message:)
+https://developer.apple.com/documentation/swiftui/alertscene/init(_:ispresented:presenting:actions:)
+https://developer.apple.com/documentation/swiftui/alertscene/init(_:ispresented:presenting:actions:message:)

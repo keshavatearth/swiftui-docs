@@ -1,0 +1,4 @@
+https://developer.apple.com/documentation/swiftui/userinterfacesizeclass
+https://developer.apple.com/documentation/swiftui/userinterfacesizeclass/compact
+https://developer.apple.com/documentation/swiftui/userinterfacesizeclass/init(_:)
+https://developer.apple.com/documentation/swiftui/userinterfacesizeclass/regular

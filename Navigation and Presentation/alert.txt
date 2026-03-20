@@ -1,0 +1,9 @@
+https://developer.apple.com/documentation/swiftui/alert
+https://developer.apple.com/documentation/swiftui/alert/button
+https://developer.apple.com/documentation/swiftui/alert/button/cancel(_:)
+https://developer.apple.com/documentation/swiftui/alert/button/cancel(_:action:)
+https://developer.apple.com/documentation/swiftui/alert/button/default(_:action:)
+https://developer.apple.com/documentation/swiftui/alert/button/destructive(_:action:)
+https://developer.apple.com/documentation/swiftui/alert/init(title:message:dismissbutton:)
+https://developer.apple.com/documentation/swiftui/alert/init(title:message:primarybutton:secondarybutton:)
+https://developer.apple.com/documentation/swiftui/alert/sidebysidebuttons(title:message:primarybutton:secondarybutton:)

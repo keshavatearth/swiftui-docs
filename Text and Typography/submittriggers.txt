@@ -1,0 +1,4 @@
+https://developer.apple.com/documentation/swiftui/submittriggers
+https://developer.apple.com/documentation/swiftui/submittriggers/init(rawvalue:)
+https://developer.apple.com/documentation/swiftui/submittriggers/search
+https://developer.apple.com/documentation/swiftui/submittriggers/text

@@ -1,0 +1,101 @@
+- https://developer.apple.com/documentation/swiftui/edge
+  - https://developer.apple.com/documentation/swiftui/edge/bottom
+  - https://developer.apple.com/documentation/swiftui/edge/corner
+  - https://developer.apple.com/documentation/swiftui/edge/corner/bottomleading
+  - https://developer.apple.com/documentation/swiftui/edge/corner/bottomtrailing
+  - https://developer.apple.com/documentation/swiftui/edge/corner/set
+  - https://developer.apple.com/documentation/swiftui/edge/corner/set/all
+  - https://developer.apple.com/documentation/swiftui/edge/corner/set/bottom
+  - https://developer.apple.com/documentation/swiftui/edge/corner/set/bottomleading
+  - https://developer.apple.com/documentation/swiftui/edge/corner/set/bottomtrailing
+  - https://developer.apple.com/documentation/swiftui/edge/corner/set/contains(_:)
+  - https://developer.apple.com/documentation/swiftui/edge/corner/set/init(_:)
+  - https://developer.apple.com/documentation/swiftui/edge/corner/set/init(rawvalue:)
+  - https://developer.apple.com/documentation/swiftui/edge/corner/set/leading
+  - https://developer.apple.com/documentation/swiftui/edge/corner/set/none
+  - https://developer.apple.com/documentation/swiftui/edge/corner/set/top
+  - https://developer.apple.com/documentation/swiftui/edge/corner/set/topleading
+  - https://developer.apple.com/documentation/swiftui/edge/corner/set/toptrailing
+  - https://developer.apple.com/documentation/swiftui/edge/corner/set/trailing
+  - https://developer.apple.com/documentation/swiftui/edge/corner/style
+  - https://developer.apple.com/documentation/swiftui/edge/corner/style/concentric
+  - https://developer.apple.com/documentation/swiftui/edge/corner/style/concentric(minimum:)
+  - https://developer.apple.com/documentation/swiftui/edge/corner/style/expressiblebyfloatliteral-implementations
+  - https://developer.apple.com/documentation/swiftui/edge/corner/style/expressiblebyintegerliteral-implementations
+  - https://developer.apple.com/documentation/swiftui/edge/corner/style/fixed(_:)
+  - https://developer.apple.com/documentation/swiftui/edge/corner/style/init(floatliteral:)
+  - https://developer.apple.com/documentation/swiftui/edge/corner/style/init(integerliteral:)
+  - https://developer.apple.com/documentation/swiftui/edge/corner/topleading
+  - https://developer.apple.com/documentation/swiftui/edge/corner/toptrailing
+  - https://developer.apple.com/documentation/swiftui/edge/init(_:)
+  - https://developer.apple.com/documentation/swiftui/edge/leading
+  - https://developer.apple.com/documentation/swiftui/edge/set
+  - https://developer.apple.com/documentation/swiftui/edge/set/all
+  - https://developer.apple.com/documentation/swiftui/edge/set/bottom
+  - https://developer.apple.com/documentation/swiftui/edge/set/horizontal
+  - https://developer.apple.com/documentation/swiftui/edge/set/init(_:)
+  - https://developer.apple.com/documentation/swiftui/edge/set/leading
+  - https://developer.apple.com/documentation/swiftui/edge/set/top
+  - https://developer.apple.com/documentation/swiftui/edge/set/trailing
+  - https://developer.apple.com/documentation/swiftui/edge/set/vertical
+  - https://developer.apple.com/documentation/swiftui/edge/top
+  - https://developer.apple.com/documentation/swiftui/edge/trailing
+
+- https://developer.apple.com/documentation/swiftui/edge3d
+  - https://developer.apple.com/documentation/swiftui/edge3d/back
+  - https://developer.apple.com/documentation/swiftui/edge3d/bottom
+  - https://developer.apple.com/documentation/swiftui/edge3d/front
+  - https://developer.apple.com/documentation/swiftui/edge3d/init(_:)
+  - https://developer.apple.com/documentation/swiftui/edge3d/leading
+  - https://developer.apple.com/documentation/swiftui/edge3d/set
+  - https://developer.apple.com/documentation/swiftui/edge3d/set/all
+  - https://developer.apple.com/documentation/swiftui/edge3d/set/back
+  - https://developer.apple.com/documentation/swiftui/edge3d/set/bottom
+  - https://developer.apple.com/documentation/swiftui/edge3d/set/depth
+  - https://developer.apple.com/documentation/swiftui/edge3d/set/front
+  - https://developer.apple.com/documentation/swiftui/edge3d/set/horizontal
+  - https://developer.apple.com/documentation/swiftui/edge3d/set/init(_:)
+  - https://developer.apple.com/documentation/swiftui/edge3d/set/leading
+  - https://developer.apple.com/documentation/swiftui/edge3d/set/top
+  - https://developer.apple.com/documentation/swiftui/edge3d/set/trailing
+  - https://developer.apple.com/documentation/swiftui/edge3d/set/vertical
+  - https://developer.apple.com/documentation/swiftui/edge3d/top
+  - https://developer.apple.com/documentation/swiftui/edge3d/trailing
+
+- https://developer.apple.com/documentation/swiftui/edgeinsets
+  - https://developer.apple.com/documentation/swiftui/edgeinsets/bottom
+  - https://developer.apple.com/documentation/swiftui/edgeinsets/init()
+  - https://developer.apple.com/documentation/swiftui/edgeinsets/init(_:)
+  - https://developer.apple.com/documentation/swiftui/edgeinsets/init(top:leading:bottom:trailing:)
+  - https://developer.apple.com/documentation/swiftui/edgeinsets/inset(by:edges:)
+  - https://developer.apple.com/documentation/swiftui/edgeinsets/leading
+  - https://developer.apple.com/documentation/swiftui/edgeinsets/top
+  - https://developer.apple.com/documentation/swiftui/edgeinsets/trailing
+
+- https://developer.apple.com/documentation/swiftui/edgeinsets3d
+  - https://developer.apple.com/documentation/swiftui/edgeinsets3d/back
+  - https://developer.apple.com/documentation/swiftui/edgeinsets3d/bottom
+  - https://developer.apple.com/documentation/swiftui/edgeinsets3d/front
+  - https://developer.apple.com/documentation/swiftui/edgeinsets3d/init(horizontal:vertical:depth:)
+  - https://developer.apple.com/documentation/swiftui/edgeinsets3d/init(top:leading:bottom:trailing:front:back:)
+  - https://developer.apple.com/documentation/swiftui/edgeinsets3d/leading
+  - https://developer.apple.com/documentation/swiftui/edgeinsets3d/top
+  - https://developer.apple.com/documentation/swiftui/edgeinsets3d/trailing
+
+- https://developer.apple.com/documentation/swiftui/horizontaledge
+  - https://developer.apple.com/documentation/swiftui/horizontaledge/leading
+  - https://developer.apple.com/documentation/swiftui/horizontaledge/set
+  - https://developer.apple.com/documentation/swiftui/horizontaledge/set/all
+  - https://developer.apple.com/documentation/swiftui/horizontaledge/set/init(_:)
+  - https://developer.apple.com/documentation/swiftui/horizontaledge/set/leading
+  - https://developer.apple.com/documentation/swiftui/horizontaledge/set/trailing
+  - https://developer.apple.com/documentation/swiftui/horizontaledge/trailing
+
+- https://developer.apple.com/documentation/swiftui/verticaledge
+  - https://developer.apple.com/documentation/swiftui/verticaledge/bottom
+  - https://developer.apple.com/documentation/swiftui/verticaledge/set
+  - https://developer.apple.com/documentation/swiftui/verticaledge/set/all
+  - https://developer.apple.com/documentation/swiftui/verticaledge/set/bottom
+  - https://developer.apple.com/documentation/swiftui/verticaledge/set/init(_:)
+  - https://developer.apple.com/documentation/swiftui/verticaledge/set/top
+  - https://developer.apple.com/documentation/swiftui/verticaledge/top

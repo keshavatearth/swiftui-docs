@@ -1,0 +1,17 @@
+https://developer.apple.com/documentation/swiftui/pointerstyle
+https://developer.apple.com/documentation/swiftui/pointerstyle/columnresize
+https://developer.apple.com/documentation/swiftui/pointerstyle/columnresize(directions:)
+https://developer.apple.com/documentation/swiftui/pointerstyle/default
+https://developer.apple.com/documentation/swiftui/pointerstyle/frameresize(position:directions:)
+https://developer.apple.com/documentation/swiftui/pointerstyle/grabactive
+https://developer.apple.com/documentation/swiftui/pointerstyle/grabidle
+https://developer.apple.com/documentation/swiftui/pointerstyle/horizontaltext
+https://developer.apple.com/documentation/swiftui/pointerstyle/image(_:hotspot:)
+https://developer.apple.com/documentation/swiftui/pointerstyle/link
+https://developer.apple.com/documentation/swiftui/pointerstyle/rectselection
+https://developer.apple.com/documentation/swiftui/pointerstyle/rowresize
+https://developer.apple.com/documentation/swiftui/pointerstyle/rowresize(directions:)
+https://developer.apple.com/documentation/swiftui/pointerstyle/shape(_:eofill:size:)
+https://developer.apple.com/documentation/swiftui/pointerstyle/verticaltext
+https://developer.apple.com/documentation/swiftui/pointerstyle/zoomin
+https://developer.apple.com/documentation/swiftui/pointerstyle/zoomout

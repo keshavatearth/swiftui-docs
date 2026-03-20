@@ -1,0 +1,36 @@
+- https://developer.apple.com/documentation/swiftui/fetchrequest
+  - https://developer.apple.com/documentation/swiftui/fetchrequest/configuration
+  - https://developer.apple.com/documentation/swiftui/fetchrequest/configuration/nspredicate
+  - https://developer.apple.com/documentation/swiftui/fetchrequest/configuration/nssortdescriptors
+  - https://developer.apple.com/documentation/swiftui/fetchrequest/configuration/sortdescriptors
+  - https://developer.apple.com/documentation/swiftui/fetchrequest/dynamicproperty-implementations
+  - https://developer.apple.com/documentation/swiftui/fetchrequest/init(entity:sortdescriptors:predicate:animation:)
+  - https://developer.apple.com/documentation/swiftui/fetchrequest/init(fetchrequest:animation:)
+  - https://developer.apple.com/documentation/swiftui/fetchrequest/init(fetchrequest:transaction:)
+  - https://developer.apple.com/documentation/swiftui/fetchrequest/init(sortdescriptors:predicate:animation:)
+  - https://developer.apple.com/documentation/swiftui/fetchrequest/projectedvalue
+  - https://developer.apple.com/documentation/swiftui/fetchrequest/update()
+  - https://developer.apple.com/documentation/swiftui/fetchrequest/wrappedvalue
+
+- https://developer.apple.com/documentation/swiftui/fetchedresults
+  - https://developer.apple.com/documentation/swiftui/fetchedresults/endindex
+  - https://developer.apple.com/documentation/swiftui/fetchedresults/nspredicate
+  - https://developer.apple.com/documentation/swiftui/fetchedresults/nssortdescriptors
+  - https://developer.apple.com/documentation/swiftui/fetchedresults/sortdescriptors
+  - https://developer.apple.com/documentation/swiftui/fetchedresults/startindex
+  - https://developer.apple.com/documentation/swiftui/fetchedresults/subscript(_:)
+
+- https://developer.apple.com/documentation/swiftui/sectionedfetchrequest
+  - https://developer.apple.com/documentation/swiftui/sectionedfetchrequest/configuration
+  - https://developer.apple.com/documentation/swiftui/sectionedfetchrequest/configuration/nspredicate
+  - https://developer.apple.com/documentation/swiftui/sectionedfetchrequest/configuration/nssortdescriptors
+  - https://developer.apple.com/documentation/swiftui/sectionedfetchrequest/configuration/sectionidentifier
+  - https://developer.apple.com/documentation/swiftui/sectionedfetchrequest/configuration/sortdescriptors
+  - https://developer.apple.com/documentation/swiftui/sectionedfetchrequest/dynamicproperty-implementations
+  - https://developer.apple.com/documentation/swiftui/sectionedfetchrequest/init(entity:sectionidentifier:sortdescriptors:predicate:animation:)
+  - https://developer.apple.com/documentation/swiftui/sectionedfetchrequest/init(fetchrequest:sectionidentifier:animation:)
+  - https://developer.apple.com/documentation/swiftui/sectionedfetchrequest/init(fetchrequest:sectionidentifier:transaction:)
+  - https://developer.apple.com/documentation/swiftui/sectionedfetchrequest/init(sectionidentifier:sortdescriptors:predicate:animation:)
+  - https://developer.apple.com/documentation/swiftui/sectionedfetchrequest/projectedvalue
+  - https://developer.apple.com/documentation/swiftui/sectionedfetchrequest/update()
+  - https://developer.apple.com/documentation/swiftui/sectionedfetchrequest/wrappedvalue

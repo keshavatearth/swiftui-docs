@@ -1,0 +1,4 @@
+https://developer.apple.com/documentation/swiftui/dialogseverity
+https://developer.apple.com/documentation/swiftui/dialogseverity/automatic
+https://developer.apple.com/documentation/swiftui/dialogseverity/critical
+https://developer.apple.com/documentation/swiftui/dialogseverity/standard

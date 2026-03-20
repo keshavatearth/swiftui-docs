@@ -1,0 +1,4 @@
+https://developer.apple.com/documentation/swiftui/scaledmetric
+https://developer.apple.com/documentation/swiftui/scaledmetric/init(wrappedvalue:)
+https://developer.apple.com/documentation/swiftui/scaledmetric/init(wrappedvalue:relativeto:)
+https://developer.apple.com/documentation/swiftui/scaledmetric/wrappedvalue

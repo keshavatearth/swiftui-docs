@@ -1,0 +1,4 @@
+https://developer.apple.com/documentation/swiftui/badgeprominence
+https://developer.apple.com/documentation/swiftui/badgeprominence/decreased
+https://developer.apple.com/documentation/swiftui/badgeprominence/increased
+https://developer.apple.com/documentation/swiftui/badgeprominence/standard

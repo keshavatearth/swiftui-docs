@@ -1,0 +1,4 @@
+https://developer.apple.com/documentation/swiftui/textalignment
+https://developer.apple.com/documentation/swiftui/textalignment/center
+https://developer.apple.com/documentation/swiftui/textalignment/leading
+https://developer.apple.com/documentation/swiftui/textalignment/trailing

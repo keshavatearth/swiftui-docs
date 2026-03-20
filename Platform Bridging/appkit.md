@@ -1,0 +1,187 @@
+- https://developer.apple.com/documentation/swiftui/appkit-integration
+
+- https://developer.apple.com/documentation/swiftui/nsapplicationdelegateadaptor
+  - https://developer.apple.com/documentation/swiftui/nsapplicationdelegateadaptor/init(_:)
+  - https://developer.apple.com/documentation/swiftui/nsapplicationdelegateadaptor/projectedvalue
+  - https://developer.apple.com/documentation/swiftui/nsapplicationdelegateadaptor/wrappedvalue
+
+- https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentable
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentable/context
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentable/coordinatespaceconverter
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentable/coordinator
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentable/handlensgesturerecognizeraction(_:context:)
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentable/handlensgesturerecognizeraction(_:context:)-8n3is
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentable/makecoordinator(converter:)
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentable/makecoordinator(converter:)-8fzsl
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentable/makensgesturerecognizer(context:)
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentable/nsgesturerecognizertype
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentable/updatensgesturerecognizer(_:context:)
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentable/updatensgesturerecognizer(_:context:)-1s5x4
+
+- https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentablecontext
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentablecontext/converter
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentablecontext/coordinator
+
+- https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentablecoordinatespaceconverter
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentablecoordinatespaceconverter/convert(globalpoint:to:)
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentablecoordinatespaceconverter/locallocation
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentablecoordinatespaceconverter/localtranslation
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentablecoordinatespaceconverter/localvelocity
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentablecoordinatespaceconverter/location(in:)
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentablecoordinatespaceconverter/translation(in:)
+  - https://developer.apple.com/documentation/swiftui/nsgesturerecognizerrepresentablecoordinatespaceconverter/velocity(in:)
+
+- https://developer.apple.com/documentation/swiftui/nshostingcontroller
+  - https://developer.apple.com/documentation/swiftui/nshostingcontroller/identifier
+  - https://developer.apple.com/documentation/swiftui/nshostingcontroller/init(coder:)
+  - https://developer.apple.com/documentation/swiftui/nshostingcontroller/init(coder:rootview:)
+  - https://developer.apple.com/documentation/swiftui/nshostingcontroller/init(rootview:)
+  - https://developer.apple.com/documentation/swiftui/nshostingcontroller/preferredcontentsize
+  - https://developer.apple.com/documentation/swiftui/nshostingcontroller/rootview
+  - https://developer.apple.com/documentation/swiftui/nshostingcontroller/safearearegions
+  - https://developer.apple.com/documentation/swiftui/nshostingcontroller/scenebridgingoptions
+  - https://developer.apple.com/documentation/swiftui/nshostingcontroller/sizethatfits(in:)
+  - https://developer.apple.com/documentation/swiftui/nshostingcontroller/sizingoptions
+
+- https://developer.apple.com/documentation/swiftui/nshostingmenu
+  - https://developer.apple.com/documentation/swiftui/nshostingmenu/init(rootview:)
+  - https://developer.apple.com/documentation/swiftui/nshostingmenu/rootview
+
+- https://developer.apple.com/documentation/swiftui/nshostingscenebridgingoptions
+  - https://developer.apple.com/documentation/swiftui/nshostingscenebridgingoptions/all
+  - https://developer.apple.com/documentation/swiftui/nshostingscenebridgingoptions/init(rawvalue:)
+  - https://developer.apple.com/documentation/swiftui/nshostingscenebridgingoptions/rawvalue
+  - https://developer.apple.com/documentation/swiftui/nshostingscenebridgingoptions/title
+  - https://developer.apple.com/documentation/swiftui/nshostingscenebridgingoptions/toolbars
+
+- https://developer.apple.com/documentation/swiftui/nshostingscenerepresentation
+  - https://developer.apple.com/documentation/swiftui/nshostingscenerepresentation/environment
+  - https://developer.apple.com/documentation/swiftui/nshostingscenerepresentation/init(rootscene:)
+
+- https://developer.apple.com/documentation/swiftui/nshostingsizingoptions
+  - https://developer.apple.com/documentation/swiftui/nshostingsizingoptions/init(rawvalue:)
+  - https://developer.apple.com/documentation/swiftui/nshostingsizingoptions/intrinsiccontentsize
+  - https://developer.apple.com/documentation/swiftui/nshostingsizingoptions/maxsize
+  - https://developer.apple.com/documentation/swiftui/nshostingsizingoptions/minsize
+  - https://developer.apple.com/documentation/swiftui/nshostingsizingoptions/preferredcontentsize
+  - https://developer.apple.com/documentation/swiftui/nshostingsizingoptions/rawvalue
+  - https://developer.apple.com/documentation/swiftui/nshostingsizingoptions/standardbounds
+
+- https://developer.apple.com/documentation/swiftui/nshostingview
+  - https://developer.apple.com/documentation/swiftui/nshostingview/acceptsfirstmouse(for:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/acceptsfirstresponder
+  - https://developer.apple.com/documentation/swiftui/nshostingview/accessibilitychildren()
+  - https://developer.apple.com/documentation/swiftui/nshostingview/accessibilitychildreninnavigationorder()
+  - https://developer.apple.com/documentation/swiftui/nshostingview/accessibilityfocuseduielement
+  - https://developer.apple.com/documentation/swiftui/nshostingview/accessibilityhittest(_:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/accessibilityrole()
+  - https://developer.apple.com/documentation/swiftui/nshostingview/accessibilitysubrole()
+  - https://developer.apple.com/documentation/swiftui/nshostingview/begindocument()
+  - https://developer.apple.com/documentation/swiftui/nshostingview/clipstobounds
+  - https://developer.apple.com/documentation/swiftui/nshostingview/cursorupdate(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/didaddsubview(_:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/didchangevalue(forkey:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/docommand(by:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/enddocument()
+  - https://developer.apple.com/documentation/swiftui/nshostingview/firstbaselineoffsetfromtop
+  - https://developer.apple.com/documentation/swiftui/nshostingview/firsttextlinecenter
+  - https://developer.apple.com/documentation/swiftui/nshostingview/forwardingtarget(for:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/hittest(_:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/init(coder:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/init(coder:rootview:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/init(rootview:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/inserttext(_:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/intrinsiccontentsize
+  - https://developer.apple.com/documentation/swiftui/nshostingview/isaccessibilityelement()
+  - https://developer.apple.com/documentation/swiftui/nshostingview/isflipped
+  - https://developer.apple.com/documentation/swiftui/nshostingview/keydown(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/keyup(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/lastbaselineoffsetfrombottom
+  - https://developer.apple.com/documentation/swiftui/nshostingview/layercontentsredrawpolicy
+  - https://developer.apple.com/documentation/swiftui/nshostingview/layout()
+  - https://developer.apple.com/documentation/swiftui/nshostingview/magnify(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/maketouchbar()
+  - https://developer.apple.com/documentation/swiftui/nshostingview/menu(for:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/mousedown(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/mousedragged(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/mouseentered(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/mouseexited(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/mousemoved(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/mouseup(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/needspaneltobecomekey
+  - https://developer.apple.com/documentation/swiftui/nshostingview/observevalue(forkeypath:of:change:context:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/othermousedown(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/othermousedragged(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/othermouseup(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/performkeyequivalent(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/prepareforreuse()
+  - https://developer.apple.com/documentation/swiftui/nshostingview/requiresconstraintbasedlayout
+  - https://developer.apple.com/documentation/swiftui/nshostingview/responds(to:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/rightmousedown(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/rightmousedragged(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/rightmouseup(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/rootview
+  - https://developer.apple.com/documentation/swiftui/nshostingview/rotate(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/safearearegions
+  - https://developer.apple.com/documentation/swiftui/nshostingview/scenebridgingoptions
+  - https://developer.apple.com/documentation/swiftui/nshostingview/scrollwheel(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/setframesize(_:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/shoulddelaywindowordering(for:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/showcontextmenuforselection(_:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/sizingoptions
+  - https://developer.apple.com/documentation/swiftui/nshostingview/touchesbegan(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/touchescancelled(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/touchesended(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/touchesmoved(with:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/updateconstraints()
+  - https://developer.apple.com/documentation/swiftui/nshostingview/userinterfacelayoutdirection
+  - https://developer.apple.com/documentation/swiftui/nshostingview/validrequestor(forsendtype:returntype:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/viewdidchangebackingproperties()
+  - https://developer.apple.com/documentation/swiftui/nshostingview/viewdidchangeeffectiveappearance()
+  - https://developer.apple.com/documentation/swiftui/nshostingview/viewdidendliveresize()
+  - https://developer.apple.com/documentation/swiftui/nshostingview/viewdidmovetowindow()
+  - https://developer.apple.com/documentation/swiftui/nshostingview/viewwillmove(towindow:)
+  - https://developer.apple.com/documentation/swiftui/nshostingview/viewwillstartliveresize()
+  - https://developer.apple.com/documentation/swiftui/nshostingview/willremovesubview(_:)
+
+- https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentable
+  - https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentable/body
+  - https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentable/context
+  - https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentable/coordinator
+  - https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentable/dismantlensviewcontroller(_:coordinator:)
+  - https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentable/dismantlensviewcontroller(_:coordinator:)-t6ob
+  - https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentable/layoutoptions
+  - https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentable/makecoordinator()
+  - https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentable/makecoordinator()-72re2
+  - https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentable/makensviewcontroller(context:)
+  - https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentable/nsviewcontrollertype
+  - https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentable/sizethatfits(_:nsviewcontroller:context:)
+  - https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentable/sizethatfits(_:nsviewcontroller:context:)-52cs0
+  - https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentable/updatensviewcontroller(_:context:)
+
+- https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentablecontext
+  - https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentablecontext/animate(changes:completion:)
+  - https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentablecontext/coordinator
+  - https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentablecontext/environment
+  - https://developer.apple.com/documentation/swiftui/nsviewcontrollerrepresentablecontext/transaction
+
+- https://developer.apple.com/documentation/swiftui/nsviewrepresentable
+  - https://developer.apple.com/documentation/swiftui/nsviewrepresentable/body
+  - https://developer.apple.com/documentation/swiftui/nsviewrepresentable/context
+  - https://developer.apple.com/documentation/swiftui/nsviewrepresentable/coordinator
+  - https://developer.apple.com/documentation/swiftui/nsviewrepresentable/dismantlensview(_:coordinator:)
+  - https://developer.apple.com/documentation/swiftui/nsviewrepresentable/dismantlensview(_:coordinator:)-21agq
+  - https://developer.apple.com/documentation/swiftui/nsviewrepresentable/layoutoptions
+  - https://developer.apple.com/documentation/swiftui/nsviewrepresentable/makecoordinator()
+  - https://developer.apple.com/documentation/swiftui/nsviewrepresentable/makecoordinator()-6l2eg
+  - https://developer.apple.com/documentation/swiftui/nsviewrepresentable/makensview(context:)
+  - https://developer.apple.com/documentation/swiftui/nsviewrepresentable/nsviewtype
+  - https://developer.apple.com/documentation/swiftui/nsviewrepresentable/sizethatfits(_:nsview:context:)
+  - https://developer.apple.com/documentation/swiftui/nsviewrepresentable/sizethatfits(_:nsview:context:)-fuqx
+  - https://developer.apple.com/documentation/swiftui/nsviewrepresentable/updatensview(_:context:)
+
+- https://developer.apple.com/documentation/swiftui/nsviewrepresentablecontext
+  - https://developer.apple.com/documentation/swiftui/nsviewrepresentablecontext/animate(changes:completion:)
+  - https://developer.apple.com/documentation/swiftui/nsviewrepresentablecontext/coordinator
+  - https://developer.apple.com/documentation/swiftui/nsviewrepresentablecontext/environment
+  - https://developer.apple.com/documentation/swiftui/nsviewrepresentablecontext/transaction

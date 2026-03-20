@@ -1,0 +1,5 @@
+https://developer.apple.com/documentation/swiftui/preferencekey
+https://developer.apple.com/documentation/swiftui/preferencekey/defaultvalue
+https://developer.apple.com/documentation/swiftui/preferencekey/defaultvalue-23qgw
+https://developer.apple.com/documentation/swiftui/preferencekey/reduce(value:nextvalue:)
+https://developer.apple.com/documentation/swiftui/preferencekey/value

@@ -1,0 +1,5 @@
+https://developer.apple.com/documentation/swiftui/interfaceorientation
+https://developer.apple.com/documentation/swiftui/interfaceorientation/landscapeleft
+https://developer.apple.com/documentation/swiftui/interfaceorientation/landscaperight
+https://developer.apple.com/documentation/swiftui/interfaceorientation/portrait
+https://developer.apple.com/documentation/swiftui/interfaceorientation/portraitupsidedown

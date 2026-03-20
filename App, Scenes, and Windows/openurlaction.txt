@@ -1,0 +1,11 @@
+https://developer.apple.com/documentation/swiftui/openurlaction
+https://developer.apple.com/documentation/swiftui/openurlaction/callasfunction(_:)
+https://developer.apple.com/documentation/swiftui/openurlaction/callasfunction(_:completion:)
+https://developer.apple.com/documentation/swiftui/openurlaction/callasfunction(_:prefersinapp:)
+https://developer.apple.com/documentation/swiftui/openurlaction/init(handler:)
+https://developer.apple.com/documentation/swiftui/openurlaction/result
+https://developer.apple.com/documentation/swiftui/openurlaction/result/discarded
+https://developer.apple.com/documentation/swiftui/openurlaction/result/handled
+https://developer.apple.com/documentation/swiftui/openurlaction/result/systemaction
+https://developer.apple.com/documentation/swiftui/openurlaction/result/systemaction(_:)
+https://developer.apple.com/documentation/swiftui/openurlaction/result/systemaction(_:prefersinapp:)

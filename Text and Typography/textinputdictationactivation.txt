@@ -1,0 +1,3 @@
+https://developer.apple.com/documentation/swiftui/textinputdictationactivation
+https://developer.apple.com/documentation/swiftui/textinputdictationactivation/onlook
+https://developer.apple.com/documentation/swiftui/textinputdictationactivation/onselect

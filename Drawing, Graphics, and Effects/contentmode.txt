@@ -1,0 +1,3 @@
+https://developer.apple.com/documentation/swiftui/contentmode
+https://developer.apple.com/documentation/swiftui/contentmode/fill
+https://developer.apple.com/documentation/swiftui/contentmode/fit

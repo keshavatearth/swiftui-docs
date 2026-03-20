@@ -1,0 +1,51 @@
+- https://developer.apple.com/documentation/swiftui/slider
+  - https://developer.apple.com/documentation/swiftui/slider/init(value:in:label:minimumvaluelabel:maximumvaluelabel:oneditingchanged:)
+  - https://developer.apple.com/documentation/swiftui/slider/init(value:in:label:oneditingchanged:)
+  - https://developer.apple.com/documentation/swiftui/slider/init(value:in:neutralvalue:enabledbounds:label:currentvaluelabel:minimumvaluelabel:maximumvaluelabel:oneditingchanged:)
+  - https://developer.apple.com/documentation/swiftui/slider/init(value:in:neutralvalue:enabledbounds:label:currentvaluelabel:minimumvaluelabel:maximumvaluelabel:ticks:oneditingchanged:)
+  - https://developer.apple.com/documentation/swiftui/slider/init(value:in:oneditingchanged:)
+  - https://developer.apple.com/documentation/swiftui/slider/init(value:in:oneditingchanged:label:)
+  - https://developer.apple.com/documentation/swiftui/slider/init(value:in:oneditingchanged:minimumvaluelabel:maximumvaluelabel:label:)
+  - https://developer.apple.com/documentation/swiftui/slider/init(value:in:step:label:minimumvaluelabel:maximumvaluelabel:oneditingchanged:)
+  - https://developer.apple.com/documentation/swiftui/slider/init(value:in:step:label:oneditingchanged:)
+  - https://developer.apple.com/documentation/swiftui/slider/init(value:in:step:neutralvalue:enabledbounds:label:currentvaluelabel:minimumvaluelabel:maximumvaluelabel:tick:oneditingchanged:)
+  - https://developer.apple.com/documentation/swiftui/slider/init(value:in:step:oneditingchanged:)
+  - https://developer.apple.com/documentation/swiftui/slider/init(value:in:step:oneditingchanged:label:)
+  - https://developer.apple.com/documentation/swiftui/slider/init(value:in:step:oneditingchanged:minimumvaluelabel:maximumvaluelabel:label:)
+
+- https://developer.apple.com/documentation/swiftui/slidertick
+  - https://developer.apple.com/documentation/swiftui/slidertick/id-swift.property
+  - https://developer.apple.com/documentation/swiftui/slidertick/id-swift.struct
+  - https://developer.apple.com/documentation/swiftui/slidertick/init(_:)
+  - https://developer.apple.com/documentation/swiftui/slidertick/init(_:_:)
+  - https://developer.apple.com/documentation/swiftui/slidertick/init(_:label:)
+
+- https://developer.apple.com/documentation/swiftui/slidertickbuilder
+  - https://developer.apple.com/documentation/swiftui/slidertickbuilder/buildblock()
+  - https://developer.apple.com/documentation/swiftui/slidertickbuilder/buildblock(_:)
+  - https://developer.apple.com/documentation/swiftui/slidertickbuilder/buildblock(_:_:)
+  - https://developer.apple.com/documentation/swiftui/slidertickbuilder/buildblock(_:_:_:)
+  - https://developer.apple.com/documentation/swiftui/slidertickbuilder/buildblock(_:_:_:_:)
+  - https://developer.apple.com/documentation/swiftui/slidertickbuilder/buildblock(_:_:_:_:_:)
+  - https://developer.apple.com/documentation/swiftui/slidertickbuilder/buildblock(_:_:_:_:_:_:)
+  - https://developer.apple.com/documentation/swiftui/slidertickbuilder/buildblock(_:_:_:_:_:_:_:)
+  - https://developer.apple.com/documentation/swiftui/slidertickbuilder/buildblock(_:_:_:_:_:_:_:_:)
+  - https://developer.apple.com/documentation/swiftui/slidertickbuilder/buildblock(_:_:_:_:_:_:_:_:_:)
+  - https://developer.apple.com/documentation/swiftui/slidertickbuilder/buildblock(_:_:_:_:_:_:_:_:_:_:)
+  - https://developer.apple.com/documentation/swiftui/slidertickbuilder/buildeither(first:)
+  - https://developer.apple.com/documentation/swiftui/slidertickbuilder/buildeither(second:)
+  - https://developer.apple.com/documentation/swiftui/slidertickbuilder/buildexpression(_:)
+  - https://developer.apple.com/documentation/swiftui/slidertickbuilder/buildif(_:)
+
+- https://developer.apple.com/documentation/swiftui/slidertickcontent
+  - https://developer.apple.com/documentation/swiftui/slidertickcontent/body-swift.associatedtype
+  - https://developer.apple.com/documentation/swiftui/slidertickcontent/body-swift.property
+  - https://developer.apple.com/documentation/swiftui/slidertickcontent/value
+
+- https://developer.apple.com/documentation/swiftui/slidertickcontentforeach
+  - https://developer.apple.com/documentation/swiftui/slidertickcontentforeach/init(_:content:)
+  - https://developer.apple.com/documentation/swiftui/slidertickcontentforeach/init(_:id:content:)
+
+- https://developer.apple.com/documentation/swiftui/tupleslidertickcontent
+  - https://developer.apple.com/documentation/swiftui/tupleslidertickcontent/tickscollection
+  - https://developer.apple.com/documentation/swiftui/tupleslidertickcontent/value

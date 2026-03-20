@@ -1,0 +1,13 @@
+https://developer.apple.com/documentation/swiftui/localizedstringkey
+https://developer.apple.com/documentation/swiftui/localizedstringkey/init(_:)
+https://developer.apple.com/documentation/swiftui/localizedstringkey/init(stringinterpolation:)
+https://developer.apple.com/documentation/swiftui/localizedstringkey/init(stringliteral:)
+https://developer.apple.com/documentation/swiftui/localizedstringkey/stringinterpolation
+https://developer.apple.com/documentation/swiftui/localizedstringkey/stringinterpolation/appendinterpolation(_:)
+https://developer.apple.com/documentation/swiftui/localizedstringkey/stringinterpolation/appendinterpolation(_:format:)
+https://developer.apple.com/documentation/swiftui/localizedstringkey/stringinterpolation/appendinterpolation(_:formatter:)
+https://developer.apple.com/documentation/swiftui/localizedstringkey/stringinterpolation/appendinterpolation(_:specifier:)
+https://developer.apple.com/documentation/swiftui/localizedstringkey/stringinterpolation/appendinterpolation(_:style:)
+https://developer.apple.com/documentation/swiftui/localizedstringkey/stringinterpolation/appendinterpolation(accessibilityname:)
+https://developer.apple.com/documentation/swiftui/localizedstringkey/stringinterpolation/appendinterpolation(timerinterval:pausetime:countsdown:showshours:)
+https://developer.apple.com/documentation/swiftui/localizedstringkey/stringinterpolation/appendliteral(_:)

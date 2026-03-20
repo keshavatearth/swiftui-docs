@@ -1,0 +1,80 @@
+- https://developer.apple.com/documentation/swiftui/alignment
+  - https://developer.apple.com/documentation/swiftui/alignment/bottom
+  - https://developer.apple.com/documentation/swiftui/alignment/bottomleading
+  - https://developer.apple.com/documentation/swiftui/alignment/bottomtrailing
+  - https://developer.apple.com/documentation/swiftui/alignment/center
+  - https://developer.apple.com/documentation/swiftui/alignment/centerfirsttextbaseline
+  - https://developer.apple.com/documentation/swiftui/alignment/centerlasttextbaseline
+  - https://developer.apple.com/documentation/swiftui/alignment/horizontal
+  - https://developer.apple.com/documentation/swiftui/alignment/init(horizontal:vertical:)
+  - https://developer.apple.com/documentation/swiftui/alignment/leading
+  - https://developer.apple.com/documentation/swiftui/alignment/leadingfirsttextbaseline
+  - https://developer.apple.com/documentation/swiftui/alignment/leadinglasttextbaseline
+  - https://developer.apple.com/documentation/swiftui/alignment/top
+  - https://developer.apple.com/documentation/swiftui/alignment/topleading
+  - https://developer.apple.com/documentation/swiftui/alignment/toptrailing
+  - https://developer.apple.com/documentation/swiftui/alignment/trailing
+  - https://developer.apple.com/documentation/swiftui/alignment/trailingfirsttextbaseline
+  - https://developer.apple.com/documentation/swiftui/alignment/trailinglasttextbaseline
+  - https://developer.apple.com/documentation/swiftui/alignment/vertical
+
+- https://developer.apple.com/documentation/swiftui/alignment3d
+  - https://developer.apple.com/documentation/swiftui/alignment3d/back
+  - https://developer.apple.com/documentation/swiftui/alignment3d/bottom
+  - https://developer.apple.com/documentation/swiftui/alignment3d/bottomback
+  - https://developer.apple.com/documentation/swiftui/alignment3d/bottomfront
+  - https://developer.apple.com/documentation/swiftui/alignment3d/bottomleading
+  - https://developer.apple.com/documentation/swiftui/alignment3d/bottomleadingback
+  - https://developer.apple.com/documentation/swiftui/alignment3d/bottomleadingfront
+  - https://developer.apple.com/documentation/swiftui/alignment3d/bottomtrailing
+  - https://developer.apple.com/documentation/swiftui/alignment3d/bottomtrailingback
+  - https://developer.apple.com/documentation/swiftui/alignment3d/bottomtrailingfront
+  - https://developer.apple.com/documentation/swiftui/alignment3d/center
+  - https://developer.apple.com/documentation/swiftui/alignment3d/depth
+  - https://developer.apple.com/documentation/swiftui/alignment3d/front
+  - https://developer.apple.com/documentation/swiftui/alignment3d/horizontal
+  - https://developer.apple.com/documentation/swiftui/alignment3d/init(horizontal:vertical:depth:)
+  - https://developer.apple.com/documentation/swiftui/alignment3d/leading
+  - https://developer.apple.com/documentation/swiftui/alignment3d/leadingback
+  - https://developer.apple.com/documentation/swiftui/alignment3d/leadingfront
+  - https://developer.apple.com/documentation/swiftui/alignment3d/top
+  - https://developer.apple.com/documentation/swiftui/alignment3d/topback
+  - https://developer.apple.com/documentation/swiftui/alignment3d/topfront
+  - https://developer.apple.com/documentation/swiftui/alignment3d/topleading
+  - https://developer.apple.com/documentation/swiftui/alignment3d/topleadingback
+  - https://developer.apple.com/documentation/swiftui/alignment3d/topleadingfront
+  - https://developer.apple.com/documentation/swiftui/alignment3d/toptrailing
+  - https://developer.apple.com/documentation/swiftui/alignment3d/toptrailingback
+  - https://developer.apple.com/documentation/swiftui/alignment3d/toptrailingfront
+  - https://developer.apple.com/documentation/swiftui/alignment3d/trailing
+  - https://developer.apple.com/documentation/swiftui/alignment3d/trailingback
+  - https://developer.apple.com/documentation/swiftui/alignment3d/trailingfront
+  - https://developer.apple.com/documentation/swiftui/alignment3d/vertical
+
+- https://developer.apple.com/documentation/swiftui/alignmentid
+  - https://developer.apple.com/documentation/swiftui/alignmentid/defaultvalue(in:)
+
+- https://developer.apple.com/documentation/swiftui/depthalignment
+  - https://developer.apple.com/documentation/swiftui/depthalignment/back
+  - https://developer.apple.com/documentation/swiftui/depthalignment/center
+  - https://developer.apple.com/documentation/swiftui/depthalignment/combineexplicit(_:)
+  - https://developer.apple.com/documentation/swiftui/depthalignment/front
+  - https://developer.apple.com/documentation/swiftui/depthalignment/init(_:)
+
+- https://developer.apple.com/documentation/swiftui/horizontalalignment
+  - https://developer.apple.com/documentation/swiftui/horizontalalignment/center
+  - https://developer.apple.com/documentation/swiftui/horizontalalignment/combineexplicit(_:)
+  - https://developer.apple.com/documentation/swiftui/horizontalalignment/init(_:)
+  - https://developer.apple.com/documentation/swiftui/horizontalalignment/leading
+  - https://developer.apple.com/documentation/swiftui/horizontalalignment/listrowseparatorleading
+  - https://developer.apple.com/documentation/swiftui/horizontalalignment/listrowseparatortrailing
+  - https://developer.apple.com/documentation/swiftui/horizontalalignment/trailing
+
+- https://developer.apple.com/documentation/swiftui/verticalalignment
+  - https://developer.apple.com/documentation/swiftui/verticalalignment/bottom
+  - https://developer.apple.com/documentation/swiftui/verticalalignment/center
+  - https://developer.apple.com/documentation/swiftui/verticalalignment/combineexplicit(_:)
+  - https://developer.apple.com/documentation/swiftui/verticalalignment/firsttextbaseline
+  - https://developer.apple.com/documentation/swiftui/verticalalignment/init(_:)
+  - https://developer.apple.com/documentation/swiftui/verticalalignment/lasttextbaseline
+  - https://developer.apple.com/documentation/swiftui/verticalalignment/top

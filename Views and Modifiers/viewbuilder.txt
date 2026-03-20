@@ -1,0 +1,8 @@
+https://developer.apple.com/documentation/swiftui/viewbuilder
+https://developer.apple.com/documentation/swiftui/viewbuilder/buildblock()
+https://developer.apple.com/documentation/swiftui/viewbuilder/buildblock(_:)
+https://developer.apple.com/documentation/swiftui/viewbuilder/buildeither(first:)
+https://developer.apple.com/documentation/swiftui/viewbuilder/buildeither(second:)
+https://developer.apple.com/documentation/swiftui/viewbuilder/buildexpression(_:)
+https://developer.apple.com/documentation/swiftui/viewbuilder/buildif(_:)
+https://developer.apple.com/documentation/swiftui/viewbuilder/buildlimitedavailability(_:)

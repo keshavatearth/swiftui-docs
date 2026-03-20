@@ -1,0 +1,7 @@
+https://developer.apple.com/documentation/swiftui/bindable
+https://developer.apple.com/documentation/swiftui/bindable/init(_:)
+https://developer.apple.com/documentation/swiftui/bindable/init(projectedvalue:)
+https://developer.apple.com/documentation/swiftui/bindable/init(wrappedvalue:)
+https://developer.apple.com/documentation/swiftui/bindable/projectedvalue
+https://developer.apple.com/documentation/swiftui/bindable/subscript(dynamicmember:)
+https://developer.apple.com/documentation/swiftui/bindable/wrappedvalue

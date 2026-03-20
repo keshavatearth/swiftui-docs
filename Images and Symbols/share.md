@@ -1,0 +1,21 @@
+- https://developer.apple.com/documentation/swiftui/defaultsharelinklabel
+
+- https://developer.apple.com/documentation/swiftui/sharelink
+  - https://developer.apple.com/documentation/swiftui/sharelink/init(_:item:subject:message:)
+  - https://developer.apple.com/documentation/swiftui/sharelink/init(_:item:subject:message:preview:)
+  - https://developer.apple.com/documentation/swiftui/sharelink/init(_:items:subject:message:)
+  - https://developer.apple.com/documentation/swiftui/sharelink/init(_:items:subject:message:preview:)
+  - https://developer.apple.com/documentation/swiftui/sharelink/init(item:subject:message:)
+  - https://developer.apple.com/documentation/swiftui/sharelink/init(item:subject:message:label:)
+  - https://developer.apple.com/documentation/swiftui/sharelink/init(item:subject:message:preview:)
+  - https://developer.apple.com/documentation/swiftui/sharelink/init(item:subject:message:preview:label:)
+  - https://developer.apple.com/documentation/swiftui/sharelink/init(items:subject:message:)
+  - https://developer.apple.com/documentation/swiftui/sharelink/init(items:subject:message:label:)
+  - https://developer.apple.com/documentation/swiftui/sharelink/init(items:subject:message:preview:)
+  - https://developer.apple.com/documentation/swiftui/sharelink/init(items:subject:message:preview:label:)
+
+- https://developer.apple.com/documentation/swiftui/sharepreview
+  - https://developer.apple.com/documentation/swiftui/sharepreview/init(_:)
+  - https://developer.apple.com/documentation/swiftui/sharepreview/init(_:icon:)
+  - https://developer.apple.com/documentation/swiftui/sharepreview/init(_:image:)
+  - https://developer.apple.com/documentation/swiftui/sharepreview/init(_:image:icon:)

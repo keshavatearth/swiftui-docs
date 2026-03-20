@@ -1,0 +1,3 @@
+https://developer.apple.com/documentation/swiftui/tupleview
+https://developer.apple.com/documentation/swiftui/tupleview/init(_:)
+https://developer.apple.com/documentation/swiftui/tupleview/value

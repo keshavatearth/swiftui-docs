@@ -1,0 +1,6 @@
+https://developer.apple.com/documentation/swiftui/contentunavailableview
+https://developer.apple.com/documentation/swiftui/contentunavailableview/init(_:image:description:)
+https://developer.apple.com/documentation/swiftui/contentunavailableview/init(_:systemimage:description:)
+https://developer.apple.com/documentation/swiftui/contentunavailableview/init(label:description:actions:)
+https://developer.apple.com/documentation/swiftui/contentunavailableview/search
+https://developer.apple.com/documentation/swiftui/contentunavailableview/search(text:)

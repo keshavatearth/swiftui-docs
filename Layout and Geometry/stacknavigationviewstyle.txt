@@ -1,0 +1,2 @@
+https://developer.apple.com/documentation/swiftui/stacknavigationviewstyle
+https://developer.apple.com/documentation/swiftui/stacknavigationviewstyle/init()

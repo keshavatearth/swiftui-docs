@@ -1,0 +1,18 @@
+- https://developer.apple.com/documentation/swiftui/frameresizedirection
+  - https://developer.apple.com/documentation/swiftui/frameresizedirection/inward
+  - https://developer.apple.com/documentation/swiftui/frameresizedirection/outward
+  - https://developer.apple.com/documentation/swiftui/frameresizedirection/set
+  - https://developer.apple.com/documentation/swiftui/frameresizedirection/set/all
+  - https://developer.apple.com/documentation/swiftui/frameresizedirection/set/init(_:)
+  - https://developer.apple.com/documentation/swiftui/frameresizedirection/set/inward
+  - https://developer.apple.com/documentation/swiftui/frameresizedirection/set/outward
+
+- https://developer.apple.com/documentation/swiftui/frameresizeposition
+  - https://developer.apple.com/documentation/swiftui/frameresizeposition/bottom
+  - https://developer.apple.com/documentation/swiftui/frameresizeposition/bottomleading
+  - https://developer.apple.com/documentation/swiftui/frameresizeposition/bottomtrailing
+  - https://developer.apple.com/documentation/swiftui/frameresizeposition/leading
+  - https://developer.apple.com/documentation/swiftui/frameresizeposition/top
+  - https://developer.apple.com/documentation/swiftui/frameresizeposition/topleading
+  - https://developer.apple.com/documentation/swiftui/frameresizeposition/toptrailing
+  - https://developer.apple.com/documentation/swiftui/frameresizeposition/trailing

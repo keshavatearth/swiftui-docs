@@ -1,0 +1,15 @@
+https://developer.apple.com/documentation/swiftui/dynamictypesize
+https://developer.apple.com/documentation/swiftui/dynamictypesize/accessibility1
+https://developer.apple.com/documentation/swiftui/dynamictypesize/accessibility2
+https://developer.apple.com/documentation/swiftui/dynamictypesize/accessibility3
+https://developer.apple.com/documentation/swiftui/dynamictypesize/accessibility4
+https://developer.apple.com/documentation/swiftui/dynamictypesize/accessibility5
+https://developer.apple.com/documentation/swiftui/dynamictypesize/init(_:)
+https://developer.apple.com/documentation/swiftui/dynamictypesize/isaccessibilitysize
+https://developer.apple.com/documentation/swiftui/dynamictypesize/large
+https://developer.apple.com/documentation/swiftui/dynamictypesize/medium
+https://developer.apple.com/documentation/swiftui/dynamictypesize/small
+https://developer.apple.com/documentation/swiftui/dynamictypesize/xlarge
+https://developer.apple.com/documentation/swiftui/dynamictypesize/xsmall
+https://developer.apple.com/documentation/swiftui/dynamictypesize/xxlarge
+https://developer.apple.com/documentation/swiftui/dynamictypesize/xxxlarge

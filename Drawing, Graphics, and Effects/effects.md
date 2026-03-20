@@ -1,0 +1,62 @@
+- https://developer.apple.com/documentation/swiftui/visualeffect
+  - https://developer.apple.com/documentation/swiftui/visualeffect/blendmode(_:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/blur(radius:opaque:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/brightness(_:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/coloreffect(_:isenabled:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/contrast(_:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/distortioneffect(_:maxsampleoffset:isenabled:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/grayscale(_:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/huerotation(_:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/layereffect(_:maxsampleoffset:isenabled:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/offset(_:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/offset(x:y:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/offset(z:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/opacity(_:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/perspectiverotationeffect(_:axis:anchor:perspective:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/rotation3deffect(_:anchor:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/rotation3deffect(_:axis:anchor:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/rotation3deffect(_:axis:anchor:anchorz:perspective:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/rotationeffect(_:anchor:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/saturation(_:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/scaleeffect(_:anchor:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/scaleeffect(x:y:anchor:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/scaleeffect(x:y:z:anchor:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/transform3deffect(_:)
+  - https://developer.apple.com/documentation/swiftui/visualeffect/transformeffect(_:)
+
+- https://developer.apple.com/documentation/swiftui/emptyvisualeffect
+  - https://developer.apple.com/documentation/swiftui/emptyvisualeffect/init()
+
+- https://developer.apple.com/documentation/swiftui/blendmode
+  - https://developer.apple.com/documentation/swiftui/blendmode/color
+  - https://developer.apple.com/documentation/swiftui/blendmode/colorburn
+  - https://developer.apple.com/documentation/swiftui/blendmode/colordodge
+  - https://developer.apple.com/documentation/swiftui/blendmode/darken
+  - https://developer.apple.com/documentation/swiftui/blendmode/destinationout
+  - https://developer.apple.com/documentation/swiftui/blendmode/destinationover
+  - https://developer.apple.com/documentation/swiftui/blendmode/difference
+  - https://developer.apple.com/documentation/swiftui/blendmode/exclusion
+  - https://developer.apple.com/documentation/swiftui/blendmode/hardlight
+  - https://developer.apple.com/documentation/swiftui/blendmode/hue
+  - https://developer.apple.com/documentation/swiftui/blendmode/lighten
+  - https://developer.apple.com/documentation/swiftui/blendmode/luminosity
+  - https://developer.apple.com/documentation/swiftui/blendmode/multiply
+  - https://developer.apple.com/documentation/swiftui/blendmode/normal
+  - https://developer.apple.com/documentation/swiftui/blendmode/overlay
+  - https://developer.apple.com/documentation/swiftui/blendmode/plusdarker
+  - https://developer.apple.com/documentation/swiftui/blendmode/pluslighter
+  - https://developer.apple.com/documentation/swiftui/blendmode/saturation
+  - https://developer.apple.com/documentation/swiftui/blendmode/screen
+  - https://developer.apple.com/documentation/swiftui/blendmode/softlight
+  - https://developer.apple.com/documentation/swiftui/blendmode/sourceatop
+
+- https://developer.apple.com/documentation/swiftui/breakthrougheffect
+  - https://developer.apple.com/documentation/swiftui/breakthrougheffect/automatic
+  - https://developer.apple.com/documentation/swiftui/breakthrougheffect/none
+  - https://developer.apple.com/documentation/swiftui/breakthrougheffect/prominent
+  - https://developer.apple.com/documentation/swiftui/breakthrougheffect/subtle
+
+- https://developer.apple.com/documentation/swiftui/paletteselectioneffect
+  - https://developer.apple.com/documentation/swiftui/paletteselectioneffect/automatic
+  - https://developer.apple.com/documentation/swiftui/paletteselectioneffect/custom
+  - https://developer.apple.com/documentation/swiftui/paletteselectioneffect/symbolvariant(_:)

@@ -1,0 +1,13 @@
+- https://developer.apple.com/documentation/swiftui/texteditorstyle
+  - https://developer.apple.com/documentation/swiftui/texteditorstyle/automatic
+  - https://developer.apple.com/documentation/swiftui/texteditorstyle/body
+  - https://developer.apple.com/documentation/swiftui/texteditorstyle/configuration
+  - https://developer.apple.com/documentation/swiftui/texteditorstyle/makebody(configuration:)
+  - https://developer.apple.com/documentation/swiftui/texteditorstyle/plain
+  - https://developer.apple.com/documentation/swiftui/texteditorstyle/roundedborder
+
+- https://developer.apple.com/documentation/swiftui/textfieldstyle
+  - https://developer.apple.com/documentation/swiftui/textfieldstyle/automatic
+  - https://developer.apple.com/documentation/swiftui/textfieldstyle/plain
+  - https://developer.apple.com/documentation/swiftui/textfieldstyle/roundedborder
+  - https://developer.apple.com/documentation/swiftui/textfieldstyle/squareborder

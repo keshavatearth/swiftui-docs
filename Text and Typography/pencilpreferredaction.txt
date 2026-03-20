@@ -1,0 +1,8 @@
+https://developer.apple.com/documentation/swiftui/pencilpreferredaction
+https://developer.apple.com/documentation/swiftui/pencilpreferredaction/ignore
+https://developer.apple.com/documentation/swiftui/pencilpreferredaction/runsystemshortcut
+https://developer.apple.com/documentation/swiftui/pencilpreferredaction/showcolorpalette
+https://developer.apple.com/documentation/swiftui/pencilpreferredaction/showcontextualpalette
+https://developer.apple.com/documentation/swiftui/pencilpreferredaction/showinkattributes
+https://developer.apple.com/documentation/swiftui/pencilpreferredaction/switcheraser
+https://developer.apple.com/documentation/swiftui/pencilpreferredaction/switchprevious

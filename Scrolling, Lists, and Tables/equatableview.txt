@@ -1,0 +1,3 @@
+https://developer.apple.com/documentation/swiftui/equatableview
+https://developer.apple.com/documentation/swiftui/equatableview/content
+https://developer.apple.com/documentation/swiftui/equatableview/init(content:)

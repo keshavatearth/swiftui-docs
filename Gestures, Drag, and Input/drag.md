@@ -1,0 +1,59 @@
+- https://developer.apple.com/documentation/swiftui/dragconfiguration
+  - https://developer.apple.com/documentation/swiftui/dragconfiguration/init(allowmove:)
+  - https://developer.apple.com/documentation/swiftui/dragconfiguration/init(allowmove:allowdelete:)
+  - https://developer.apple.com/documentation/swiftui/dragconfiguration/init(operationswithinapp:operationsoutsideapp:)
+  - https://developer.apple.com/documentation/swiftui/dragconfiguration/operationsoutsideapp-swift.property
+  - https://developer.apple.com/documentation/swiftui/dragconfiguration/operationsoutsideapp-swift.struct
+  - https://developer.apple.com/documentation/swiftui/dragconfiguration/operationsoutsideapp-swift.struct/allowalias
+  - https://developer.apple.com/documentation/swiftui/dragconfiguration/operationsoutsideapp-swift.struct/init(allowcopy:)
+  - https://developer.apple.com/documentation/swiftui/dragconfiguration/operationsoutsideapp-swift.struct/init(allowcopy:allowmove:allowdelete:)
+  - https://developer.apple.com/documentation/swiftui/dragconfiguration/operationswithinapp-swift.property
+  - https://developer.apple.com/documentation/swiftui/dragconfiguration/operationswithinapp-swift.struct
+  - https://developer.apple.com/documentation/swiftui/dragconfiguration/operationswithinapp-swift.struct/allowalias
+  - https://developer.apple.com/documentation/swiftui/dragconfiguration/operationswithinapp-swift.struct/init(allowcopy:allowmove:allowdelete:)
+  - https://developer.apple.com/documentation/swiftui/dragconfiguration/operationswithinapp-swift.struct/init(allowmove:)
+
+- https://developer.apple.com/documentation/swiftui/draggesture
+  - https://developer.apple.com/documentation/swiftui/draggesture/coordinatespace
+  - https://developer.apple.com/documentation/swiftui/draggesture/init(minimumdistance:coordinatespace3d:)
+  - https://developer.apple.com/documentation/swiftui/draggesture/init(minimumdistance:coordinatespace:)
+  - https://developer.apple.com/documentation/swiftui/draggesture/init(minimumdistance:coordinatespace:)-3804h
+  - https://developer.apple.com/documentation/swiftui/draggesture/init(minimumdistance:coordinatespace:)-8ffe5
+  - https://developer.apple.com/documentation/swiftui/draggesture/minimumdistance
+  - https://developer.apple.com/documentation/swiftui/draggesture/value
+  - https://developer.apple.com/documentation/swiftui/draggesture/value/inputdevicepose3d
+  - https://developer.apple.com/documentation/swiftui/draggesture/value/location
+  - https://developer.apple.com/documentation/swiftui/draggesture/value/location3d
+  - https://developer.apple.com/documentation/swiftui/draggesture/value/predictedendlocation
+  - https://developer.apple.com/documentation/swiftui/draggesture/value/predictedendlocation3d
+  - https://developer.apple.com/documentation/swiftui/draggesture/value/predictedendtranslation
+  - https://developer.apple.com/documentation/swiftui/draggesture/value/predictedendtranslation3d
+  - https://developer.apple.com/documentation/swiftui/draggesture/value/startinputdevicepose3d
+  - https://developer.apple.com/documentation/swiftui/draggesture/value/startlocation
+  - https://developer.apple.com/documentation/swiftui/draggesture/value/startlocation3d
+  - https://developer.apple.com/documentation/swiftui/draggesture/value/time
+  - https://developer.apple.com/documentation/swiftui/draggesture/value/translation
+  - https://developer.apple.com/documentation/swiftui/draggesture/value/translation3d
+  - https://developer.apple.com/documentation/swiftui/draggesture/value/velocity
+
+- https://developer.apple.com/documentation/swiftui/dragsession
+  - https://developer.apple.com/documentation/swiftui/dragsession/draggeditemids(for:)
+  - https://developer.apple.com/documentation/swiftui/dragsession/draggeditemindex
+  - https://developer.apple.com/documentation/swiftui/dragsession/id-swift.property
+  - https://developer.apple.com/documentation/swiftui/dragsession/id-swift.struct
+  - https://developer.apple.com/documentation/swiftui/dragsession/id-swift.struct/matches(_:)
+  - https://developer.apple.com/documentation/swiftui/dragsession/location
+  - https://developer.apple.com/documentation/swiftui/dragsession/phase-swift.enum
+  - https://developer.apple.com/documentation/swiftui/dragsession/phase-swift.enum/active
+  - https://developer.apple.com/documentation/swiftui/dragsession/phase-swift.enum/datatransfercompleted
+  - https://developer.apple.com/documentation/swiftui/dragsession/phase-swift.enum/ended(_:)
+  - https://developer.apple.com/documentation/swiftui/dragsession/phase-swift.enum/ending(_:)
+  - https://developer.apple.com/documentation/swiftui/dragsession/phase-swift.enum/initial
+  - https://developer.apple.com/documentation/swiftui/dragsession/phase-swift.property
+
+- https://developer.apple.com/documentation/swiftui/dragdroppreviewsformation
+  - https://developer.apple.com/documentation/swiftui/dragdroppreviewsformation/default
+  - https://developer.apple.com/documentation/swiftui/dragdroppreviewsformation/list
+  - https://developer.apple.com/documentation/swiftui/dragdroppreviewsformation/none
+  - https://developer.apple.com/documentation/swiftui/dragdroppreviewsformation/pile
+  - https://developer.apple.com/documentation/swiftui/dragdroppreviewsformation/stack

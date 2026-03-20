@@ -1,0 +1,14 @@
+https://developer.apple.com/documentation/swiftui/binding
+https://developer.apple.com/documentation/swiftui/binding/animation(_:)
+https://developer.apple.com/documentation/swiftui/binding/constant(_:)
+https://developer.apple.com/documentation/swiftui/binding/id
+https://developer.apple.com/documentation/swiftui/binding/identifiable-implementations
+https://developer.apple.com/documentation/swiftui/binding/init(_:)
+https://developer.apple.com/documentation/swiftui/binding/init(get:set:)
+https://developer.apple.com/documentation/swiftui/binding/init(projectedvalue:)
+https://developer.apple.com/documentation/swiftui/binding/projectedvalue
+https://developer.apple.com/documentation/swiftui/binding/subscript(_:)
+https://developer.apple.com/documentation/swiftui/binding/subscript(dynamicmember:)
+https://developer.apple.com/documentation/swiftui/binding/transaction
+https://developer.apple.com/documentation/swiftui/binding/transaction(_:)
+https://developer.apple.com/documentation/swiftui/binding/wrappedvalue

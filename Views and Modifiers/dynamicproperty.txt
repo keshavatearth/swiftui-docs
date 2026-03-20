@@ -1,0 +1,3 @@
+https://developer.apple.com/documentation/swiftui/dynamicproperty
+https://developer.apple.com/documentation/swiftui/dynamicproperty/update()
+https://developer.apple.com/documentation/swiftui/dynamicproperty/update()-9fxv4

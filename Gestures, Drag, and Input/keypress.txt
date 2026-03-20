@@ -1,0 +1,13 @@
+https://developer.apple.com/documentation/swiftui/keypress
+https://developer.apple.com/documentation/swiftui/keypress/characters
+https://developer.apple.com/documentation/swiftui/keypress/key
+https://developer.apple.com/documentation/swiftui/keypress/modifiers
+https://developer.apple.com/documentation/swiftui/keypress/phase
+https://developer.apple.com/documentation/swiftui/keypress/phases
+https://developer.apple.com/documentation/swiftui/keypress/phases/all
+https://developer.apple.com/documentation/swiftui/keypress/phases/down
+https://developer.apple.com/documentation/swiftui/keypress/phases/repeat
+https://developer.apple.com/documentation/swiftui/keypress/phases/up
+https://developer.apple.com/documentation/swiftui/keypress/result
+https://developer.apple.com/documentation/swiftui/keypress/result/handled
+https://developer.apple.com/documentation/swiftui/keypress/result/ignored

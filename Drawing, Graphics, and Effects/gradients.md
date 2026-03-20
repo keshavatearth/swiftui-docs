@@ -1,0 +1,66 @@
+- https://developer.apple.com/documentation/swiftui/angulargradient
+  - https://developer.apple.com/documentation/swiftui/angulargradient/init(colors:center:angle:)
+  - https://developer.apple.com/documentation/swiftui/angulargradient/init(colors:center:startangle:endangle:)
+  - https://developer.apple.com/documentation/swiftui/angulargradient/init(gradient:center:angle:)
+  - https://developer.apple.com/documentation/swiftui/angulargradient/init(gradient:center:startangle:endangle:)
+  - https://developer.apple.com/documentation/swiftui/angulargradient/init(stops:center:angle:)
+  - https://developer.apple.com/documentation/swiftui/angulargradient/init(stops:center:startangle:endangle:)
+
+- https://developer.apple.com/documentation/swiftui/anygradient
+  - https://developer.apple.com/documentation/swiftui/anygradient/colorspace(_:)
+  - https://developer.apple.com/documentation/swiftui/anygradient/init(_:)
+
+- https://developer.apple.com/documentation/swiftui/ellipticalgradient
+  - https://developer.apple.com/documentation/swiftui/ellipticalgradient/init(colors:center:startradiusfraction:endradiusfraction:)
+  - https://developer.apple.com/documentation/swiftui/ellipticalgradient/init(gradient:center:startradiusfraction:endradiusfraction:)
+  - https://developer.apple.com/documentation/swiftui/ellipticalgradient/init(stops:center:startradiusfraction:endradiusfraction:)
+
+- https://developer.apple.com/documentation/swiftui/gradient
+  - https://developer.apple.com/documentation/swiftui/gradient/colorspace
+  - https://developer.apple.com/documentation/swiftui/gradient/colorspace(_:)
+  - https://developer.apple.com/documentation/swiftui/gradient/colorspace/device
+  - https://developer.apple.com/documentation/swiftui/gradient/colorspace/perceptual
+  - https://developer.apple.com/documentation/swiftui/gradient/init(colors:)
+  - https://developer.apple.com/documentation/swiftui/gradient/init(stops:)
+  - https://developer.apple.com/documentation/swiftui/gradient/stop
+  - https://developer.apple.com/documentation/swiftui/gradient/stop/color
+  - https://developer.apple.com/documentation/swiftui/gradient/stop/init(color:location:)
+  - https://developer.apple.com/documentation/swiftui/gradient/stop/location
+  - https://developer.apple.com/documentation/swiftui/gradient/stops
+
+- https://developer.apple.com/documentation/swiftui/lineargradient
+  - https://developer.apple.com/documentation/swiftui/lineargradient/init(colors:startpoint:endpoint:)
+  - https://developer.apple.com/documentation/swiftui/lineargradient/init(gradient:startpoint:endpoint:)
+  - https://developer.apple.com/documentation/swiftui/lineargradient/init(stops:startpoint:endpoint:)
+
+- https://developer.apple.com/documentation/swiftui/meshgradient
+  - https://developer.apple.com/documentation/swiftui/meshgradient/background
+  - https://developer.apple.com/documentation/swiftui/meshgradient/bezierpoint
+  - https://developer.apple.com/documentation/swiftui/meshgradient/bezierpoint/bottomcontrolpoint
+  - https://developer.apple.com/documentation/swiftui/meshgradient/bezierpoint/init(position:leadingcontrolpoint:topcontrolpoint:trailingcontrolpoint:bottomcontrolpoint:)
+  - https://developer.apple.com/documentation/swiftui/meshgradient/bezierpoint/leadingcontrolpoint
+  - https://developer.apple.com/documentation/swiftui/meshgradient/bezierpoint/position
+  - https://developer.apple.com/documentation/swiftui/meshgradient/bezierpoint/topcontrolpoint
+  - https://developer.apple.com/documentation/swiftui/meshgradient/bezierpoint/trailingcontrolpoint
+  - https://developer.apple.com/documentation/swiftui/meshgradient/colors-swift.enum
+  - https://developer.apple.com/documentation/swiftui/meshgradient/colors-swift.enum/colors(_:)
+  - https://developer.apple.com/documentation/swiftui/meshgradient/colors-swift.enum/resolvedcolors(_:)
+  - https://developer.apple.com/documentation/swiftui/meshgradient/colors-swift.property
+  - https://developer.apple.com/documentation/swiftui/meshgradient/colorspace
+  - https://developer.apple.com/documentation/swiftui/meshgradient/height
+  - https://developer.apple.com/documentation/swiftui/meshgradient/init(width:height:bezierpoints:colors:background:smoothscolors:colorspace:)
+  - https://developer.apple.com/documentation/swiftui/meshgradient/init(width:height:bezierpoints:resolvedcolors:background:smoothscolors:colorspace:)
+  - https://developer.apple.com/documentation/swiftui/meshgradient/init(width:height:locations:colors:background:smoothscolors:colorspace:)
+  - https://developer.apple.com/documentation/swiftui/meshgradient/init(width:height:points:colors:background:smoothscolors:colorspace:)
+  - https://developer.apple.com/documentation/swiftui/meshgradient/init(width:height:points:resolvedcolors:background:smoothscolors:colorspace:)
+  - https://developer.apple.com/documentation/swiftui/meshgradient/locations-swift.enum
+  - https://developer.apple.com/documentation/swiftui/meshgradient/locations-swift.enum/bezierpoints(_:)
+  - https://developer.apple.com/documentation/swiftui/meshgradient/locations-swift.enum/points(_:)
+  - https://developer.apple.com/documentation/swiftui/meshgradient/locations-swift.property
+  - https://developer.apple.com/documentation/swiftui/meshgradient/smoothscolors
+  - https://developer.apple.com/documentation/swiftui/meshgradient/width
+
+- https://developer.apple.com/documentation/swiftui/radialgradient
+  - https://developer.apple.com/documentation/swiftui/radialgradient/init(colors:center:startradius:endradius:)
+  - https://developer.apple.com/documentation/swiftui/radialgradient/init(gradient:center:startradius:endradius:)
+  - https://developer.apple.com/documentation/swiftui/radialgradient/init(stops:center:startradius:endradius:)

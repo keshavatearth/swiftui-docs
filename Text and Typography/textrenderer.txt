@@ -1,0 +1,6 @@
+https://developer.apple.com/documentation/swiftui/textrenderer
+https://developer.apple.com/documentation/swiftui/textrenderer/displaypadding
+https://developer.apple.com/documentation/swiftui/textrenderer/displaypadding-9l6t9
+https://developer.apple.com/documentation/swiftui/textrenderer/draw(layout:in:)
+https://developer.apple.com/documentation/swiftui/textrenderer/sizethatfits(proposal:text:)
+https://developer.apple.com/documentation/swiftui/textrenderer/sizethatfits(proposal:text:)-3wr9v

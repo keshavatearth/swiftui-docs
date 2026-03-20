@@ -1,0 +1,10 @@
+https://developer.apple.com/documentation/swiftui/submitlabel
+https://developer.apple.com/documentation/swiftui/submitlabel/continue
+https://developer.apple.com/documentation/swiftui/submitlabel/done
+https://developer.apple.com/documentation/swiftui/submitlabel/go
+https://developer.apple.com/documentation/swiftui/submitlabel/join
+https://developer.apple.com/documentation/swiftui/submitlabel/next
+https://developer.apple.com/documentation/swiftui/submitlabel/return
+https://developer.apple.com/documentation/swiftui/submitlabel/route
+https://developer.apple.com/documentation/swiftui/submitlabel/search
+https://developer.apple.com/documentation/swiftui/submitlabel/send

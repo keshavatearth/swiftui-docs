@@ -1,0 +1,6 @@
+https://developer.apple.com/documentation/swiftui/redactionreasons
+https://developer.apple.com/documentation/swiftui/redactionreasons/init(rawvalue:)
+https://developer.apple.com/documentation/swiftui/redactionreasons/invalidated
+https://developer.apple.com/documentation/swiftui/redactionreasons/placeholder
+https://developer.apple.com/documentation/swiftui/redactionreasons/privacy
+https://developer.apple.com/documentation/swiftui/redactionreasons/rawvalue
